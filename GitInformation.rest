@@ -16,25 +16,25 @@ Next, run
   git clone https://github.com/YOUR_LOGIN/modelica-buildings.git
   # Make some changes
   modelica-buildings/
-  # Add a remote upstream so that you can get changes from the development branch
+  # Add a remote upstream so that you can get changes from the develop branch
   git remote add upstream https://github.com/lbl-srg/modelica-buildings.git
   # Fetch upstream changes, without changing local files
   git fetch upstream
   emacs README.md 
   git commit -m "Made changes to README.md" README.md
   # Merge the changes from the upstream master (the main repo) with your local files
-  git merge upstream/development
+  git merge upstream/develop
   # Push the changes to your repository
   git push
 
 Finally, on the web interface of your account, issue a *Pull Request* so that the changes
-are merged to the development branch.
+are merged to the develop branch.
 
-------------------------------------------------------
-Make changes on the development of the main repository
-------------------------------------------------------
+---------------------------------------------------
+Make changes on the develop of the main repository
+---------------------------------------------------
 
-To check out the main development branch, change the README.md file, and upload the change, run
+To check out the main develop branch, change the README.md file, and upload the change, run
 
 .. code-block:: bash
 
