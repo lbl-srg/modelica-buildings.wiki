@@ -1,4 +1,5 @@
-Below are information for a typical workflow. See also http://nvie.com/posts/a-successful-git-branching-model.
+Below are information for a typical workflow.
+We follow the branching model described in http://nvie.com/posts/a-successful-git-branching-model.
 
 -----------------------------
 Make changes on your own fork
@@ -15,25 +16,25 @@ Next, run
   git clone https://github.com/YOUR_LOGIN/modelica-buildings.git
   # Make some changes
   modelica-buildings/
-  # Add a remote upstream so that you can get changes from the master
+  # Add a remote upstream so that you can get changes from the development branch
   git remote add upstream https://github.com/lbl-srg/modelica-buildings.git
   # Fetch upstream changes, without changing local files
   git fetch upstream
   emacs README.md 
   git commit -m "Made changes to README.md" README.md
   # Merge the changes from the upstream master (the main repo) with your local files
-  git merge upstream/master
+  git merge upstream/development
   # Push the changes to your repository
   git push
 
 Finally, on the web interface of your account, issue a *Pull Request* so that the changes
-are merged to the master.
+are merged to the development branch.
 
--------------------------------------------------
-Make changes on the master of the main repository
--------------------------------------------------
+------------------------------------------------------
+Make changes on the development of the main repository
+------------------------------------------------------
 
-To check out the main branch, change the README.md file, and upload the change, run
+To check out the main development branch, change the README.md file, and upload the change, run
 
 .. code-block:: bash
 
