@@ -12,11 +12,11 @@ Next, run
 
 .. code-block:: bash
 
-  git clone https://github.com/YOUR_LOGIN/sandbox.git
+  git clone https://github.com/YOUR_LOGIN/modelica-buildings.git
   # Make some changes
-  sandbox/
+  modelica-buildings/
   # Add a remote upstream so that you can get changes from the master
-  git remote add upstream https://github.com/lbl-srg/sandbox.git
+  git remote add upstream https://github.com/lbl-srg/modelica-buildings.git
   # Fetch upstream changes, without changing local files
   git fetch upstream
   emacs README.md 
@@ -37,8 +37,8 @@ To check out the main branch, change the README.md file, and upload the change, 
 
 .. code-block:: bash
 
-   git clone https://github.com/lbl-srg/sandbox.git
-   cd sandbox/
+   git clone https://github.com/lbl-srg/modelica-buildings.git
+   cd modelica-buildings/
    emacs README.md 
    git commit -m "Changed readme" README.md
    git push
@@ -52,7 +52,7 @@ To add a bug fix to a release branch, proceed as follows:
 .. code-block:: bash
 
   # Clone repository
-  git clone https://github.com/lbl-srg/sandbox.git
+  git clone https://github.com/lbl-srg/modelica-buildings.git
   # Checkout the Release_4.0 branch
   git checkout Release_4.0
   # Make changes to the models
