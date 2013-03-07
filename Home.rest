@@ -1,3 +1,3 @@
 This is the new repository of the Modelica Buildings library which will replace the old trac repository.
 
-For how to contribute changes, see `git information <GitInformation>`_.
+For how to contribute changes, see `git information <wiki/GitInformation>`_.
