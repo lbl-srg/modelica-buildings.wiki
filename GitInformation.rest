@@ -38,8 +38,11 @@ To check out the main develop branch, change the README.md file, and upload the 
 
 .. code-block:: bash
 
+   # Clone the repository. This will checkout the origin/master, below we will switch to origin/develop
    git clone https://github.com/lbl-srg/modelica-buildings.git
    cd modelica-buildings/
+   # Switch to the develop branch
+   git checkout develop
    emacs README.md 
    git commit -m "Changed readme" README.md
    git push
