@@ -1,6 +1,6 @@
 Below are information for a typical workflow.
 We follow the branching model described in http://nvie.com/posts/a-successful-git-branching-model.
-Hence, all development forks of and merges into the development branch. The master branch only gets updated with code that is close to release.
+Hence, all development forks of and merges into the development branch. The master branch only gets updated with code that is close to a release.
 
 -----------------------------
 Make changes on your own fork
