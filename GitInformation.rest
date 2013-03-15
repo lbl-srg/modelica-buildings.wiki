@@ -41,58 +41,66 @@ to modify the ``README.md`` file using a branch we call updateReadme.
 
 .. code-block:: bash
 
-mbp-mw:git mwetter$ git clone https://github.com/lbl-srg/sandbox.git
-Cloning into 'sandbox'...
-remote: Counting objects: 68, done.
-remote: Compressing objects: 100% (35/35), done.
-remote: Total 68 (delta 13), reused 66 (delta 11)
-Unpacking objects: 100% (68/68), done.
-mbp-mw:git mwetter$ cd sandbox/
-mbp-mw:sandbox mwetter$ git branch
-* develop
-mbp-mw:sandbox mwetter$ git checkout develop
-Already on 'develop'
-mbp-mw:sandbox mwetter$ git checkout -b updateReadme
-Switched to a new branch 'updateReadme'
-mbp-mw:sandbox mwetter$ git branch
-  develop
-* updateReadme
-mbp-mw:sandbox mwetter$ echo "Added a line in updateReadme" >> README.md 
-mbp-mw:sandbox mwetter$ git commit -m "Updated README.md" README.md 
-[updateReadme 25b562c] Updated README.md
- 1 file changed, 1 insertion(+)
-mbp-mw:sandbox mwetter$ git push origin updateReadme
-Counting objects: 5, done.
-Delta compression using up to 4 threads.
-Compressing objects: 100% (3/3), done.
-Writing objects: 100% (3/3), 397 bytes, done.
-Total 3 (delta 0), reused 0 (delta 0)
-To https://github.com/lbl-srg/sandbox.git
- * [new branch]      updateReadme -> updateReadme
-mbp-mw:sandbox mwetter$ echo "Added a second line in updateReadme" >> README.md 
-mbp-mw:sandbox mwetter$ git commit -m "Updated README.md a second time" README.md 
-[updateReadme f8f29c5] Updated README.md a second time
- 1 file changed, 1 insertion(+)
-mbp-mw:sandbox mwetter$ git push
-Counting objects: 5, done.
-Delta compression using up to 4 threads.
-Compressing objects: 100% (3/3), done.
-Writing objects: 100% (3/3), 384 bytes, done.
-Total 3 (delta 1), reused 0 (delta 0)
-To https://github.com/lbl-srg/sandbox.git
-   25b562c..f8f29c5  updateReadme -> updateReadme
-mbp-mw:sandbox mwetter$ git checkout develop
-Switched to branch 'develop'
-mbp-mw:sandbox mwetter$ git merge updateReadme
-Updating 7034cfd..f8f29c5
-Fast-forward
- README.md |    2 ++
- 1 file changed, 2 insertions(+)
-mbp-mw:sandbox mwetter$ git push
-Total 0 (delta 0), reused 0 (delta 0)
-To https://github.com/lbl-srg/sandbox.git
-   7034cfd..f8f29c5  develop -> develop
-mbp-mw:sandbox mwetter$ 
+  $ git clone https://github.com/lbl-srg/modelica-buildings.git
+  Cloning into 'modelica-buildings'...
+  remote: Counting objects: 68, done.
+  remote: Compressing objects: 100% (35/35), done.
+  remote: Total 68 (delta 13), reused 66 (delta 11)
+  Unpacking objects: 100% (68/68), done.
+  $ cd modelica-buildings/
+  $ git branch
+  * develop
+  $ git checkout develop
+  Already on 'develop'
+  $ git checkout -b updateReadme
+  Switched to a new branch 'updateReadme'
+  $ git branch
+    develop
+  * updateReadme
+  $ echo "Added a line in updateReadme" >> README.md 
+  $ git commit -m "Updated README.md" README.md 
+  [updateReadme 25b562c] Updated README.md
+   1 file changed, 1 insertion(+)
+  $ git push origin updateReadme
+  Counting objects: 5, done.
+  Delta compression using up to 4 threads.
+  Compressing objects: 100% (3/3), done.
+  Writing objects: 100% (3/3), 397 bytes, done.
+  Total 3 (delta 0), reused 0 (delta 0)
+  To https://github.com/lbl-srg/modelica-buildings.git
+   * [new branch]      updateReadme -> updateReadme
+  $ echo "Added a second line in updateReadme" >> README.md 
+  $ git commit -m "Updated README.md a second time" README.md 
+  [updateReadme f8f29c5] Updated README.md a second time
+   1 file changed, 1 insertion(+)
+  $ git push
+  Counting objects: 5, done.
+  Delta compression using up to 4 threads.
+  Compressing objects: 100% (3/3), done.
+  Writing objects: 100% (3/3), 384 bytes, done.
+  Total 3 (delta 1), reused 0 (delta 0)
+  To https://github.com/lbl-srg/modelica-buildings.git
+     25b562c..f8f29c5  updateReadme -> updateReadme
+  $ git checkout develop
+  Switched to branch 'develop'
+  $ git merge updateReadme
+  Updating 7034cfd..f8f29c5
+  Fast-forward
+   README.md |    2 ++
+   1 file changed, 2 insertions(+)
+  $ git push
+  Total 0 (delta 0), reused 0 (delta 0)
+  To https://github.com/lbl-srg/modelica-buildings.git
+     7034cfd..f8f29c5  develop -> develop
+  $
+
+Note that in the first push command, we used 
+
+.. code-block:: bash
+
+  $ git push origin updateReadme
+
+to have the branch pushed to the github servers.
 
 
 -----------------------------------
@@ -108,9 +116,9 @@ To add a bug fix to a release branch, proceed as follows:
   # Checkout the Release_4.0 branch
   git checkout Release_4.0
   # Make changes to the models
-  emacs modelica/MyPackage\ 4.0/package.mo &
+  emacs modelica/MyPackage/package.mo &
   # Commit changes
-  git commit -m "Added bugfix" modelica/MyPackage\ 4.0/package.mo
+  git commit -m "Added bugfix" modelica/MyPackage/package.mo
   # Upload changes to server
   git push
   # Switch to master branch
