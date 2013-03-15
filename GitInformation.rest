@@ -31,22 +31,69 @@ Next, run
 Finally, on the web interface of your account, issue a *Pull Request* so that the changes
 are merged to the develop branch.
 
----------------------------------------------------
-Make changes on the develop of the main repository
----------------------------------------------------
+-------------------------------------------------
+Make changes using a branch of the develop branch
+-------------------------------------------------
 
-To check out the main develop branch, change the README.md file, and upload the change, run
+To add a new feature, we branch of from the ``develop`` branch, add the feature, and
+when it is stable, merge it back to the ``develop`` branch. As an example, we show below how
+to modify the ``README.md`` file using a branch we call updateReadme.
 
 .. code-block:: bash
 
-   # Clone the repository. This will checkout the origin/master, below we will switch to origin/develop
-   git clone https://github.com/lbl-srg/modelica-buildings.git
-   cd modelica-buildings/
-   # Switch to the develop branch
-   git checkout develop
-   emacs README.md 
-   git commit -m "Changed readme" README.md
-   git push
+mbp-mw:git mwetter$ git clone https://github.com/lbl-srg/sandbox.git
+Cloning into 'sandbox'...
+remote: Counting objects: 68, done.
+remote: Compressing objects: 100% (35/35), done.
+remote: Total 68 (delta 13), reused 66 (delta 11)
+Unpacking objects: 100% (68/68), done.
+mbp-mw:git mwetter$ cd sandbox/
+mbp-mw:sandbox mwetter$ git branch
+* develop
+mbp-mw:sandbox mwetter$ git checkout develop
+Already on 'develop'
+mbp-mw:sandbox mwetter$ git checkout -b updateReadme
+Switched to a new branch 'updateReadme'
+mbp-mw:sandbox mwetter$ git branch
+  develop
+* updateReadme
+mbp-mw:sandbox mwetter$ echo "Added a line in updateReadme" >> README.md 
+mbp-mw:sandbox mwetter$ git commit -m "Updated README.md" README.md 
+[updateReadme 25b562c] Updated README.md
+ 1 file changed, 1 insertion(+)
+mbp-mw:sandbox mwetter$ git push origin updateReadme
+Counting objects: 5, done.
+Delta compression using up to 4 threads.
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 397 bytes, done.
+Total 3 (delta 0), reused 0 (delta 0)
+To https://github.com/lbl-srg/sandbox.git
+ * [new branch]      updateReadme -> updateReadme
+mbp-mw:sandbox mwetter$ echo "Added a second line in updateReadme" >> README.md 
+mbp-mw:sandbox mwetter$ git commit -m "Updated README.md a second time" README.md 
+[updateReadme f8f29c5] Updated README.md a second time
+ 1 file changed, 1 insertion(+)
+mbp-mw:sandbox mwetter$ git push
+Counting objects: 5, done.
+Delta compression using up to 4 threads.
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 384 bytes, done.
+Total 3 (delta 1), reused 0 (delta 0)
+To https://github.com/lbl-srg/sandbox.git
+   25b562c..f8f29c5  updateReadme -> updateReadme
+mbp-mw:sandbox mwetter$ git checkout develop
+Switched to branch 'develop'
+mbp-mw:sandbox mwetter$ git merge updateReadme
+Updating 7034cfd..f8f29c5
+Fast-forward
+ README.md |    2 ++
+ 1 file changed, 2 insertions(+)
+mbp-mw:sandbox mwetter$ git push
+Total 0 (delta 0), reused 0 (delta 0)
+To https://github.com/lbl-srg/sandbox.git
+   7034cfd..f8f29c5  develop -> develop
+mbp-mw:sandbox mwetter$ 
+
 
 -----------------------------------
 Add a bug fix on the release branch
