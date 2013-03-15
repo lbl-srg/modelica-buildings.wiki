@@ -37,7 +37,7 @@ Make changes using a branch of the develop branch
 
 To add a new feature, we branch of from the ``develop`` branch, add the feature, and
 when it is stable, merge it back to the ``develop`` branch. As an example, we show below how
-to modify the ``README.md`` file using a branch we call updateReadme.
+to modify the ``README.md`` file using a branch we call ``updateReadme``.
 
 .. code-block:: bash
 
