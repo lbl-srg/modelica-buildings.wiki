@@ -1,6 +1,6 @@
 Below are information for a typical workflow.
 We follow the branching model described in http://nvie.com/posts/a-successful-git-branching-model.
-Hence, all development forks of and merges into the development branch. The master branch only gets updated with code that is close to a release.
+Hence, all development forks of and, once it is tested and stable, merges into the ``develop`` branch. The ``master`` branch only gets updated with code that is close to a release.
 
 -------------------------------------------
 Make changes on the master of your own fork
@@ -14,22 +14,23 @@ Next, run
 
 .. code-block:: bash
 
-  git clone https://github.com/YOUR_LOGIN/modelica-buildings.git
+  $ git clone https://github.com/YOUR_LOGIN/modelica-buildings.git
   # Make some changes
-  modelica-buildings/
+  $ cd modelica-buildings/
   # Add a remote upstream so that you can get changes from the develop branch
-  git remote add upstream https://github.com/lbl-srg/modelica-buildings.git
+  $ git remote add upstream https://github.com/lbl-srg/modelica-buildings.git
   # Fetch upstream changes, without changing local files
-  git fetch upstream
-  emacs README.md 
-  git commit -m "Made changes to README.md" README.md
+  $ git fetch upstream
+  $ emacs README.md 
+  $ git commit -m "Made changes to README.md" README.md
   # Merge the changes from the upstream master (the main repo) with your local files
-  git merge upstream/develop
+  $ git merge upstream/develop
   # Push the changes to your repository
-  git push
+  $ git push
+  $
 
 Finally, on the web interface of your account, issue a *Pull Request* so that the changes
-are merged to the develop branch.
+are merged to the ``develop`` branch.
 
 -------------------------------------------------
 Make changes using a branch of the develop branch
