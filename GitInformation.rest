@@ -94,13 +94,18 @@ to modify the ``README.md`` file using a branch we call ``updateReadme``.
      7034cfd..f8f29c5  develop -> develop
   $
 
-Note that in the first push command, we used 
+Note that in the first push command, we used ``git push origin updateReadme``
+to have the branch pushed to the github servers.
+
+Finally, we delete the branch ``updateReadme`` on the server and the local repository.
 
 .. code-block:: bash
-
-  $ git push origin updateReadme
-
-to have the branch pushed to the github servers.
+  
+  $ git push origin --delete updateReadme
+  To https://github.com/lbl-srg/sandbox.git
+   - [deleted]         updateReadme
+  $ git branch -D updateReadme
+  Deleted branch updateReadme (was f8f29c5).
 
 
 -----------------------------------
