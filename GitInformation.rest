@@ -107,25 +107,4 @@ Finally, we delete the branch ``updateReadme`` on the server and the local repos
    - [deleted]         updateReadme
   $ git branch -D updateReadme
   Deleted branch updateReadme (was f8f29c5).
-
-
------------------------------------
-Add a bug fix on the release branch
------------------------------------
-
-To add a bug fix to a release branch, proceed as follows:
-
-.. code-block:: bash
-
-  # Clone repository
-  git clone https://github.com/lbl-srg/modelica-buildings.git
-  # Checkout the Release_4.0 branch
-  git checkout Release_4.0
-  # Make changes to the models
-  emacs modelica/MyPackage/package.mo &
-  # Commit changes
-  git commit -m "Added bugfix" modelica/MyPackage/package.mo
-  # Upload changes to server
-  git push
-  # Switch to master branch
-  git checkout master
+  $
