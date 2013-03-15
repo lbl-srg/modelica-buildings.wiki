@@ -102,7 +102,7 @@ Finally, we delete the branch ``updateReadme`` on the server and the local repos
 .. code-block:: bash
   
   $ git push origin --delete updateReadme
-  To https://github.com/lbl-srg/sandbox.git
+  To https://github.com/lbl-srg/modelica-buildings.git
    - [deleted]         updateReadme
   $ git branch -D updateReadme
   Deleted branch updateReadme (was f8f29c5).
