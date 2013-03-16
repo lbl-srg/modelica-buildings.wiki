@@ -191,7 +191,7 @@ Documentation
 Unit Tests
 ----------
 
-#. Implement at least one unit test for each class and run the unit tests. See `unit test implementation <UnitTests>`_.
+#. Implement at least one unit test for each class and run the unit tests. See `unit test implementation <Unit-Tests>`_.
 #. Use ``Buildings.Utilities.Diagnostics.AssertEquality`` to cause a test to fail if the result is incorrect.
 #. Ensure that no unit test requires a numerical Jacobian. If a numerical Jacobian is needed, improve the model.
 
