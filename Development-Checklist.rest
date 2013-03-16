@@ -84,7 +84,7 @@ Equations and Algorithms
 
    ..
 
-   Next, translate the model again to see what functions cannot be differentiated symbolically. Then, implement symbolic derivatives for this function. See `implementation of function derivatives <FunctionDerivatives>`_.
+   Next, translate the model again to see what functions cannot be differentiated symbolically. Then, implement symbolic derivatives for this function. See `implementation of function derivatives <Function-Derivatives>`_.
 
 ---------
 Functions
