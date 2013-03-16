@@ -54,35 +54,33 @@ To make a release of the Modelica library, proceed as follows:
 
 10. Prepare next development version by:
  
- a. Adding a new ``ReleaseNotes`` package to ``Buildings/package.mo``. Use this `template <ReleaseNotesTemplate>`_.
- b. Update in ``Buildings/package.mo`` the section
+    a. Adding a new ``ReleaseNotes`` package to ``Buildings/package.mo``. Use this `template <ReleaseNotesTemplate>`_.
+    b. Update in ``Buildings/package.mo`` the section
 
-    .. code-block:: modelica
+       .. code-block:: modelica
 
-       annotation (
-       version="1.1",
-       versionBuild=0,
-       versionDate="2011-11-04",
-       dateModified="2011-12-07 23:20:00Z",
-       uses(Modelica(version="3.2")),
+          annotation (
+          version="1.1",
+          versionBuild=0,
+          versionDate="2011-11-04",
+          dateModified="2011-12-07 23:20:00Z",
+          uses(Modelica(version="3.2")),
 
- ..
+    c. Update in the same file
 
-    and also update
+       .. code-block:: html
 
-    .. code-block:: html
-
-       annotation (Documentation(info="<html>
-        <p>
-        This section summarizes the changes that have been performed
-        on the Buildings library.
-        </p>
-        <p>
-        <ul>
-        <li> 
-        <a href=\"modelica://Buildings.UsersGuide.ReleaseNotes.Version_1_4_build1\">
-        Version 1.4 build1</a>(xxx, 2013)</li>
-        </li>
+          annotation (Documentation(info="<html>
+           <p>
+           This section summarizes the changes that have been performed
+           on the Buildings library.
+           </p>
+           <p>
+           <ul>
+           <li> 
+           <a href=\"modelica://Buildings.UsersGuide.ReleaseNotes.Version_1_4_build1\">
+           Version 1.4 build1</a>(xxx, 2013)</li>
+           </li>
 
 ----------
 User Guide
@@ -114,7 +112,7 @@ To update the user guide, proceed as follows:
 
    ..
 
-  The second form can be used if ``make linkcheck`` reports broken links because links point to ``http://simulationresearch.lbl.gov/modelica/releases/latest/help`` and hence files that were added to the current release may not yet be posted under ``latest``.
+   The second form can be used if ``make linkcheck`` reports broken links because links point to ``http://simulationresearch.lbl.gov/modelica/releases/latest/help`` and hence files that were added to the current release may not yet be posted under ``latest``.
 
 -------------------
 BuildingsPy library
