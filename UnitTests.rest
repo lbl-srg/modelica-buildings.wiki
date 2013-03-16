@@ -46,8 +46,8 @@ The script ``runUnitTests.py`` calls a python script that
 #. runs these unit tests,
 #. compares all variables that are plotted by an ``*.mos`` script to reference results that are stored in ``Buildings/Resources/ReferenceResults/[simulator name]/``.
 
- a. If the results changed by more than 1E-3 absolute or relative error, a warning is written to the console and a plot with the reference results and the new results is shown to the user. Unless the script is run with the ``-b`` flag, the user is asked whether to accept the changes.
- b. If the results are the same, no message will be written to the console.
+   a. If the results changed by more than 1E-3 absolute or relative error, a warning is written to the console and a plot with the reference results and the new results is shown to the user. Unless the script is run with the ``-b`` flag, the user is asked whether to accept the changes.
+   b. If the results are the same, no message will be written to the console.
 
 6. collects the dymola log files from each process,
 #. writes the combined log file ``unitTests.log`` in the current directory, and exits with the message 'Unit tests completed successfully.' or with an error message.
@@ -120,6 +120,5 @@ Finally, a model developer needs to commit the new reference results to svn, and
 
 Note that if other reference result files changed because of the new contribution, then these other changes must only be committed if they are intentional and if the reason for the change can be explained. 
 
-.. attention::
-   To avoid introducing bugs in the library, do not commit changes that you cannot explain.
+*To avoid introducing bugs in the library, do not commit changes that you cannot explain.*
 
