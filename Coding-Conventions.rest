@@ -1,6 +1,6 @@
-========================================
-Checklist for the Development of a Class
-========================================
+==================
+Coding Conventions
+==================
 
 This page provides a check list that should be used when contributing a new class (model, block, function etc.) to the library. 
 
