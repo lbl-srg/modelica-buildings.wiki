@@ -1,3 +1,11 @@
 This is the new repository of the Modelica Buildings library which will replace the old trac repository.
 
-For how to contribute changes, see `git information <wiki/GitInformation>`_.
+See 
+
+===============================   ====================================
+`<wiki/GitInformation>`_          For information about git
+`<wiki/Bug-Report>`_              For how to file a bug report
+`<wiki/Development-Checklist>`_   For coding conventions
+`<wiki/Release-Version>`_         For how to release a new version
+`<wiki/Unit-Tests>`_              For how to set up and run unit tests
+===============================   ====================================
