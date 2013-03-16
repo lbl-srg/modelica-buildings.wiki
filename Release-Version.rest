@@ -54,7 +54,7 @@ To make a release of the Modelica library, proceed as follows:
 
 10. Prepare next development version by:
  
-    a. Adding a new ``ReleaseNotes`` package to ``Buildings/package.mo``. Use this `template <ReleaseNotesTemplate>`_.
+    a. Adding a new ``ReleaseNotes`` package to ``Buildings/package.mo``. Use this `template <ReleaseNotes-Template>`_.
     b. Update in ``Buildings/package.mo`` the section
 
        .. code-block:: modelica
