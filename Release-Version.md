@@ -39,7 +39,7 @@ To make a release of the Modelica library, proceed as follows:
    ln -s vX.Y_buildZ latest
    ```
 1. Prepare next development version by:
-    a. Adding a new ```ReleaseNotes``` package to ```Buildings/package.mo```. Use this `template <ReleaseNotes-Template>`_.
+    a. Adding a new ```ReleaseNotes``` package to ```Buildings/package.mo```. Use this [template](ReleaseNotes-Template).
     b. Update in ```Buildings/package.mo``` the section
        ```
        annotation (
