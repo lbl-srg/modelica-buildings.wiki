@@ -39,30 +39,30 @@ To make a release of the Modelica library, proceed as follows:
    ln -s vX.Y_buildZ latest
    ```
 1. Prepare next development version by:
-    a. Adding a new ```ReleaseNotes``` package to ```Buildings/package.mo```. Use this [template](ReleaseNotes-Template).
-    b. Update in ```Buildings/package.mo``` the section
-       ```
-       annotation (
-       version="1.1",
-       versionBuild=0,
-       versionDate="2011-11-04",
-       dateModified="2011-12-07 23:20:00Z",
-       uses(Modelica(version="3.2")),
-       ```
-    c. Update in the same file
-       ```html
-       annotation (Documentation(info="<html>
-        <p>
-        This section summarizes the changes that have been performed
-        on the Buildings library.
-        </p>
-        <p>
-        <ul>
-        <li> 
-        <a href="modelica://Buildings.UsersGuide.ReleaseNotes.Version_1_4_build1">
-        Version 1.4 build1</a>(xxx, 2013)</li>
-        </li>
-       ```
+   1. Adding a new ```ReleaseNotes``` package to ```Buildings/package.mo```. Use this [template](ReleaseNotes-Template).
+   1. Update in ```Buildings/package.mo``` the section
+      ```
+      annotation (
+      version="1.1",
+      versionBuild=0,
+      versionDate="2011-11-04",
+      dateModified="2011-12-07 23:20:00Z",
+      uses(Modelica(version="3.2")),
+      ```
+   1. Update in the same file
+      ```html
+      annotation (Documentation(info="<html>
+       <p>
+       This section summarizes the changes that have been performed
+       on the Buildings library.
+       </p>
+       <p>
+       <ul>
+       <li> 
+       <a href="modelica://Buildings.UsersGuide.ReleaseNotes.Version_1_4_build1">
+       Version 1.4 build1</a>(xxx, 2013)</li>
+       </li>
+      ```
 
 ## User Guide
 
