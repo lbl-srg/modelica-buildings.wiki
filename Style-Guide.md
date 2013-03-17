@@ -55,7 +55,7 @@ Number of numerical Jacobians: 1
    ```
 Hidden.PrintFailureToDifferentiate = true;
    ```
-   Next, translate the model again to see what functions cannot be differentiated symbolically. Then, implement symbolic derivatives for this function. See [implementation of function derivatives](FunctionDerivatives).
+   Next, translate the model again to see what functions cannot be differentiated symbolically. Then, implement symbolic derivatives for this function. See [implementation of function derivatives](Function-Derivatives).
 
 
 ## Functions
@@ -129,6 +129,6 @@ Buildings.Fluid.Sensors.Density</a>.
 1. If anything still needs to be revised, add the string ```fixme``` with a descriptive comment. Prior to a library release, the library will be searched for this string to avoid releasing unfinished code.
 
 ## Unit Tests
-1. Implement at least one unit test for each class and run the unit tests. See [unit test implementation](UnitTests).
+1. Implement at least one unit test for each class and run the unit tests. See [unit test implementation](Unit-Tests).
 1. Use ```Buildings.Utilities.Diagnostics.AssertEquality``` to cause a test to fail if the result is incorrect.
 1. Ensure that no unit test requires a numerical Jacobian. If a numerical Jacobian is needed, improve the model.
