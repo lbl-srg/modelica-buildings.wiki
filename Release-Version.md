@@ -59,7 +59,7 @@ To make a release of the Modelica library, proceed as follows:
         <p>
         <ul>
         <li> 
-        <a href=\"modelica://Buildings.UsersGuide.ReleaseNotes.Version_1_4_build1\">
+        <a href="modelica://Buildings.UsersGuide.ReleaseNotes.Version_1_4_build1">
         Version 1.4 build1</a>(xxx, 2013)</li>
         </li>
        ```
