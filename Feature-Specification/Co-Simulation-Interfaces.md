@@ -13,7 +13,7 @@ This link will require a fixed sampling time in which data are exchanged between
 ## Discussion
 This will also allow linking Modelica-based models with controls hardware using digital/analog converters or a BACnet interface from the BCVTB.
 
-== Actual Implementation ==
+## Actual Implementation
 A block that can connect to the BCVTB has been implemented. It is available in the Buildings library version 0.6.0 or higher and documented [here](http://gaia.lbl.gov/bie/modelica/releases/0.6.0/help/Buildings_Utilities_IO_BCVTB.html).
 
 In addition, an FMU for co-simulation import interface has been developed for EnergyPlus, and an FMU for co-simulation export facility for EnergyPlus will be released in 2013.
