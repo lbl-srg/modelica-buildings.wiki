@@ -1,8 +1,0 @@
-==========
-Bug Report
-==========
-If you need technical support for specific model in the Buildings library or find a bug, please follow these steps:  
-
-#. Update your Buildings library to the newest version posted on http://simulationresearch.lbl.gov/modelica/Download
-#. Update your Modelica Environment (such as Dymola) to the newest version.
-#. If the first two steps do not help, submit a bug report as described in http://simulationresearch.lbl.gov/modelica/userGuide/help.html
