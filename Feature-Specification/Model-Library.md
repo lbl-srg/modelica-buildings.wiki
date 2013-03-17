@@ -15,5 +15,5 @@ The implementation should be realized using the Modelica language as it is an op
 
 Development of a basic modeling library has been started. 
 See http://simulationresearch.lbl.gov/modelica.
-The interface for co-simulation is available from http://simulationresearch.lbl.gov/bcvtb
+The interface for co-simulation is available from http://simulationresearch.lbl.gov/bcvtb.
 
