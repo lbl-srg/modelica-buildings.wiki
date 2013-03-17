@@ -1,7 +1,5 @@
-Use this template to make a new ReleaseNotes in ``Buildings/package.mo``
-
-.. code-block:: html
-
+Use this template to make a new ReleaseNotes in ```Buildings/package.mo```
+```html
    class Version_X_Y_buildY "Version X.Y build Z"
      extends Modelica.Icons.ReleaseNotes;
        annotation (Documentation(info="<html>
@@ -139,5 +137,5 @@ Use this template to make a new ReleaseNotes in ``Buildings/package.mo``
    </p>
    </html>"));
    end Version_X_Y_buildY;
-
+```
 
