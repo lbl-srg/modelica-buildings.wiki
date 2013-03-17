@@ -4,7 +4,7 @@ This page provides a check list that should be used when contributing a new clas
 
 
 ## General
-1. Follow the conventions in [[http://simulationresearch.lbl.gov/modelica/releases/latest/help/Buildings_UsersGuide.html#Buildings.UsersGuide.Conventions|Buildings.UsersGuide.Conventions]].
+1. Follow the conventions in [Buildings.UsersGuide.Conventions](http://simulationresearch.lbl.gov/modelica/releases/latest/help/Buildings_UsersGuide.html#Buildings.UsersGuide.Conventions).
 1. Partial classes and base classes that are not of interest to the user should be stored in a subdirectory called ```BaseClasses```.
 1. Do not copy sections of code. Use object inheritance.
 1. Implement components of fluid flow systems by extending the partial classes in ```Buildings.Fluid.Interfaces```.
@@ -54,7 +54,7 @@ Number of numerical Jacobians: 1
    ```
 Hidden.PrintFailureToDifferentiate = true;
 ```
-   Next, translate the model again to see what functions cannot be differentiated symbolically. Then, implement symbolic derivatives for this function. See [[FunctionDerivatives| implementation of function derivatives]].
+   Next, translate the model again to see what functions cannot be differentiated symbolically. Then, implement symbolic derivatives for this function. See [implementation of function derivatives](FunctionDerivatives).
 
 
 ## Functions
@@ -81,7 +81,7 @@ parameter Types.Dynamics substanceDynamics=energyDynamics
    ```html
 The polynomial has the form
 </p>
-<p align=\"center\" style=\"font-style:italic;\">
+<p align="center" style="font-style:italic;">
   y = a<sub>1</sub> + a<sub>2</sub> x + a<sub>3</sub> x<sup>2</sup> + ...
 </p>
 <p>
@@ -94,7 +94,7 @@ To linearize the equation, set <code>linearize=true</code>.
    To format tables, use
    ```html
 <p>
-  <table border=\"1\" cellspacing=0 cellpadding=2 style=\"border-collapse:collapse;\">
+  <table border="1" cellspacing=0 cellpadding=2 style="border-collapse:collapse;">
   <tr>
       <th>Header 1</th>
       <th>Header 2</th>
@@ -108,8 +108,8 @@ To linearize the equation, set <code>linearize=true</code>.
    ```
    To include figures, place the figure into a directory in ```Buildings/Resources/Images/``` that has the same name as the full package. For example, use
 ```html
-<p align=\"center\">
-<img src=\"modelica://Buildings/Resources/Images/Fluid/FixedResistances/FixedResistanceDpM.png\"/>
+<p align="center">
+<img src="modelica://Buildings/Resources/Images/Fluid/FixedResistances/FixedResistanceDpM.png"/>
 </p>
    ```
    To create new figures, put the source file for the figure, preferably in ```svg``` format, in the same directory as the ```png``` file. ```svg``` files can be created with http://inkscape.org/, which works on any operating system. See for example the file in ```Resources/Images/Examples/Tutorial/SpaceCooling/schematics.svg```.
@@ -118,7 +118,7 @@ To linearize the equation, set <code>linearize=true</code>.
 1. Start headings with ```<h4>```.
 1. Add hyperlinks to other models using their full name. For example, use 
    ```html
-See <a href=\"modelica://Buildings.Fluid.Sensors.Density\">
+See <a href="modelica://Buildings.Fluid.Sensors.Density">
 Buildings.Fluid.Sensors.Density</a>.
    ```
 1. To refer to names of parameters or variables in the documentation and revision sections, use the syntax ```<code>...</code>```. Do not use ```<tt>...</tt>```.
@@ -127,6 +127,6 @@ Buildings.Fluid.Sensors.Density</a>.
 1. If anything still needs to be revised, add the string ```fixme``` with a descriptive comment. Prior to a library release, the library will be searched for this string to avoid releasing unfinished code.
 
 ## Unit Tests
-1. Implement at least one unit test for each class and run the unit tests. See [[UnitTests| unit test implementation]].
+1. Implement at least one unit test for each class and run the unit tests. See [unit test implementation](UnitTests).
 1. Use ```Buildings.Utilities.Diagnostics.AssertEquality``` to cause a test to fail if the result is incorrect.
 1. Ensure that no unit test requires a numerical Jacobian. If a numerical Jacobian is needed, improve the model.
