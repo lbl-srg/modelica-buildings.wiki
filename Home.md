@@ -1,5 +1,3 @@
-This is the new repository of the Modelica Buildings library which will replace the old trac repository.
-
 | Main page                               | About                      |
 |:----------------------------------------|:---------------------------|
 | [Git information](wiki/Git-Information) | How to branch or fork code | 
