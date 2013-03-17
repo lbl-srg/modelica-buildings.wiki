@@ -37,8 +37,8 @@ The script ```runUnitTests.py``` calls a python script that
 1. creates run scripts that run all unit tests,
 1. runs these unit tests,
 1. compares all variables that are plotted by an ```*.mos``` script to reference results that are stored in ```Buildings/Resources/ReferenceResults/[simulator name]/```.
-   a. If the results changed by more than 1E-3 absolute or relative error, a warning is written to the console and a plot with the reference results and the new results is shown to the user. Unless the script is run with the ```-b``` flag, the user is asked whether to accept the changes.
-   b. If the results are the same, no message will be written to the console.
+  1. If the results changed by more than 1E-3 absolute or relative error, a warning is written to the console and a plot with the reference results and the new results is shown to the user. Unless the script is run with the ```-b``` flag, the user is asked whether to accept the changes.
+  1. If the results are the same, no message will be written to the console.
 1. collects the dymola log files from each process,
 1. writes the combined log file ```unitTests.log``` in the current directory, and exits with the message 'Unit tests completed successfully.' or with an error message.
 
@@ -52,14 +52,14 @@ To enable an automatic unit test, a model developer needs to
 1. provide a Modelica script in ```Buildings/Resources/Scripts/Dymola/.../Examples```. This script needs to run the model and it needs to plot results. 
 1. commit to git the new reference results that are generated in ```Buildings/Resources/ReferenceResults/Dymola``` when running the unit tests.
 
-The Modelica script must be in such a way that it can be run from the top-level directory of the ''Buildings'' library. See any of the example files that are in the directories ```Examples``` of the library.
+The Modelica script must be in such a way that it can be run from the top-level directory of the _Buildings_ library. See any of the example files that are in the directories ```Examples``` of the library.
 
 For convenience, although not required for automatic unit testing, each example model should have an entry of the form
 ```modelica
-   model Damper
-    annotation(Diagram, 
-      __Dymola_Commands(file="modelica://Buildings/Resources/Scripts/Dymola/Fluid/Actuators/Examples/Damper.mos" 
-                             "Simulate and plot"));
+model Damper
+  annotation(Diagram, 
+    __Dymola_Commands(file="modelica://Buildings/Resources/Scripts/Dymola/Fluid/Actuators/Examples/Damper.mos" 
+                           "Simulate and plot"));
 ```
 This will add an item to Dymola's pull-down menu. The Modelica script needs to contain a plot command that plots model results. Only plotted results will be included in when comparing the new results with reference results.
 For example, the script to run the unit test for the model ```Damper``` is as follows:
