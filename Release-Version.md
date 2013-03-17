@@ -9,15 +9,15 @@ To make a release of the Modelica library, proceed as follows:
 1. Merge your changes to the trunk.
 1. Update the first lines in the file ```Buildings/package.mo```, such as
    ```
-      annotation (
-      version="1.0",
-      versionBuild=2,
-      versionDate="2011-11-04",
-      dateModified = "$Date: 2011-12-08 15:54:40 -0800 (Thu, 08 Dec 2011) $",
-      uses(Modelica(version="3.2")),
-      conversion(
-       from(version="0.12", 
-            script="modelica://Buildings/Resources/Scripts/Dymola/ConvertModelica_from_0.12.0_to_0.13.mos")),
+   annotation (
+   version="1.0",
+   versionBuild=2,
+   versionDate="2011-11-04",
+   dateModified = "$Date: 2011-12-08 15:54:40 -0800 (Thu, 08 Dec 2011) $",
+   uses(Modelica(version="3.2")),
+   conversion(
+     from(version="0.12", 
+          script="modelica://Buildings/Resources/Scripts/Dymola/ConvertModelica_from_0.12.0_to_0.13.mos")),
    ```
    Use ```versionBuild=0``` prior to any release, ```versionBuild=1``` for the first release of a version, and increment it for every release of a bug fix that is compatible with previous releases of the same version number. 
 
