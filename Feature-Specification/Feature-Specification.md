@@ -1,7 +1,7 @@
 # Feature Specification
 
-* [Model library](Feature-Specification/Model-Library)
-* [Co-simulation](Feature-Specification/Co-Simulation-Interfaces) (to MATLAB, Simulink, EnergyPlus, TRNSYS, ESP-r etc.)
+* [Model library](Model-Library)
+* [Co-simulation](Co-Simulation-Interfaces) (to MATLAB, Simulink, EnergyPlus, TRNSYS, ESP-r etc.)
 
 # Resources
 
