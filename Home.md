@@ -5,5 +5,5 @@
 | [Style guide](wiki/Style-Guide)                          | Style guide and coding conventions that need to be followed to contribute to the library |
 | [Unit tests](wiki/Unit-Tests)                            | How to add models to the unit tests and how to run the unit tests |
 | [Release version](wiki/Release-Version)                  | How to release a new version |
-| [Feature specification](wiki/Feature-Specification/Home) | How to specify a new feature for the library |
+| [Feature specification](wiki/Feature-Specification/Overview) | How to specify a new feature for the library |
 
