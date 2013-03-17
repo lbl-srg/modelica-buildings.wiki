@@ -28,41 +28,41 @@ To make a release of the Modelica library, proceed as follows:
 1. Run the unit tests as described above.
 1. Run the script ```makeRelease.py``` with arguments such as
    ```bash
-      makeRelease.py --version 1.0 --build 1
+   makeRelease.py --version 1.0 --build 1
    ```
 1. Copy the files to the web server using the script ```postBuildingsTagToSrg.sh```.
 1. Update http://simulationresearch.lbl.gov/modelica/Download.
 1. Update the web link using
    ```bash
-      cd /usr/local/www/simulationresearch/modelica/releases
-      rm latest
-      ln -s vX.Y_buildZ latest
+   cd /usr/local/www/simulationresearch/modelica/releases
+   rm latest
+   ln -s vX.Y_buildZ latest
    ```
 1. Prepare next development version by:
     a. Adding a new ```ReleaseNotes``` package to ```Buildings/package.mo```. Use this `template <ReleaseNotes-Template>`_.
     b. Update in ```Buildings/package.mo``` the section
        ```
-          annotation (
-          version="1.1",
-          versionBuild=0,
-          versionDate="2011-11-04",
-          dateModified="2011-12-07 23:20:00Z",
-          uses(Modelica(version="3.2")),
+       annotation (
+       version="1.1",
+       versionBuild=0,
+       versionDate="2011-11-04",
+       dateModified="2011-12-07 23:20:00Z",
+       uses(Modelica(version="3.2")),
        ```
     c. Update in the same file
        ```html
-          annotation (Documentation(info="<html>
-           <p>
-           This section summarizes the changes that have been performed
-           on the Buildings library.
-           </p>
-           <p>
-           <ul>
-           <li> 
-           <a href=\"modelica://Buildings.UsersGuide.ReleaseNotes.Version_1_4_build1\">
-           Version 1.4 build1</a>(xxx, 2013)</li>
-           </li>
-        ```
+       annotation (Documentation(info="<html>
+        <p>
+        This section summarizes the changes that have been performed
+        on the Buildings library.
+        </p>
+        <p>
+        <ul>
+        <li> 
+        <a href=\"modelica://Buildings.UsersGuide.ReleaseNotes.Version_1_4_build1\">
+        Version 1.4 build1</a>(xxx, 2013)</li>
+        </li>
+       ```
 
 ## User Guide
 
@@ -70,17 +70,17 @@ To update the user guide, proceed as follows:
 
 1. Type
    ```bash
-      cd vX.Y_buildZ/bie/userGuide
+   cd vX.Y_buildZ/bie/userGuide
    ```
 1. Either type
    ```bash
-      make dist
+   make dist
    ```
    or
    ```bash
-      make html
-      make linkcheck
-      make copytowww
+   make html
+   make linkcheck
+   make copytowww
    ```
    The second form can be used if ```make linkcheck``` reports broken links because links point to <http://simulationresearch.lbl.gov/modelica/releases/latest/help> and hence files that were added to the current release may not yet be posted under ```latest```.
 
@@ -90,38 +90,38 @@ To update the ```BuildingsPy``` python package, proceed as follows:
 
 1. In ```BuildingsPy/setup.py```, update the version number in the section
    ```python
-      setup(
-       name = "buildingspy",
-       version = "1.1.0",
+   setup(
+     name = "buildingspy",
+     version = "1.1.0",
    ```
 1. Update the file ```BuildingsPy/CHANGES.txt```, in particular, include the release date as
    ```python
-      BuildingsPy Changelog
-      ---------------------
+   BuildingsPy Changelog
+   ---------------------
 
-      Version 1.1.0, July 26, 2012 -- Release 1.1
-      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      - Added ...
+   Version 1.1.0, July 26, 2012 -- Release 1.1
+   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   - Added ...
    ```
 1. In ```doc/source/conf.py```, update the version numbers on the lines
    ```bash
-      # The short X.Y version.
-      version = "1.1"
-      # The full version, including alpha/beta/rc tags.
-      release = "1.1.1"
+   # The short X.Y version.
+   version = "1.1"
+   # The full version, including alpha/beta/rc tags.
+   release = "1.1.1"
    ```
 1. Set environment variables and delete temporary files by running from ```bie/BuildingsPy``` the commands
    ```bash
-      export PYTHONPATH=${PYTHONPATH}:`pwd`
-      find . \( -name '*~' -or -name '.DS_Store' \) -delete
+   export PYTHONPATH=${PYTHONPATH}:`pwd`
+   find . \( -name '*~' -or -name '.DS_Store' \) -delete
    ```
 1. Run
    ```bash
-      make dist
+   make dist
    ```
 1. To copy the files to the server, run
    ```bash
-      postBuildingsPyToWeb.sh
+   postBuildingsPyToWeb.sh
    ```
 
 
