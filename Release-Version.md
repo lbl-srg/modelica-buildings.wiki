@@ -13,7 +13,7 @@ To make a release of the Modelica library, proceed as follows:
    version="1.0",
    versionBuild=2,
    versionDate="2011-11-04",
-   dateModified = "$Date: 2011-12-08 15:54:40 -0800 (Thu, 08 Dec 2011) $",
+   dateModified = "2011-12-08",
    uses(Modelica(version="3.2")),
    conversion(
      from(version="0.12", 
@@ -23,9 +23,9 @@ To make a release of the Modelica library, proceed as follows:
 
    The keyword ```versionDate``` is only changed when ```version``` changes. A new ```versionBuild``` does **not** change ```versionDate```, but it does update ```dateModified``` in the format above, which can be processed by Modelica tools.
 
-1. Make sure that the script ```ConvertModelica_from_0.12.0_to_0.13.mos``` contains all update commands.
+1. Make sure that the conversion script, such as ```ConvertModelica_from_0.12.0_to_0.13.mos```, contains all update commands.
 1. Run the script ```bin/checkRelease.py``` to check for invalid syntax.
-1. Run the unit tests as described above.
+1. Run the [unit tests](Unit-Tests).
 1. Run the script ```makeRelease.py``` with arguments such as
    ```bash
    makeRelease.py --version 1.0 --build 1
@@ -46,7 +46,7 @@ To make a release of the Modelica library, proceed as follows:
       version="1.1",
       versionBuild=0,
       versionDate="2011-11-04",
-      dateModified="2011-12-07 23:20:00Z",
+      dateModified="2011-12-07",
       uses(Modelica(version="3.2")),
       ```
    1. Update in the same file
