@@ -49,11 +49,12 @@ dp = smooth(1, if V_flow == 0 then 0 else f(V_flow));
 1. Whenever possible, a Modelica tool should not have to do numerical differentiation. For example, in Dymola, if your model translation log shows
    ```
 Number of numerical Jacobians: 1
-   ``` 
+   ```
    (or any number other than zero), then enter on the command line
+
    ```
 Hidden.PrintFailureToDifferentiate = true;
-```
+   ```
    Next, translate the model again to see what functions cannot be differentiated symbolically. Then, implement symbolic derivatives for this function. See [implementation of function derivatives](FunctionDerivatives).
 
 
@@ -79,13 +80,14 @@ parameter Types.Dynamics substanceDynamics=energyDynamics
    ```
 1. Add model documentation to the ```info``` section. To document equations, use the format
    ```html
-The polynomial has the form
-</p>
-<p align="center" style="font-style:italic;">
-  y = a<sub>1</sub> + a<sub>2</sub> x + a<sub>3</sub> x<sup>2</sup> + ...
-</p>
-<p>
-where <i>a<sub>1</sub></i> is ...
+   <p>
+   The polynomial has the form
+   </p>
+   <p align="center" style="font-style:italic;">
+   y = a<sub>1</sub> + a<sub>2</sub> x + a<sub>3</sub> x<sup>2</sup> + ...
+   </p>
+   <p>
+   where <i>a<sub>1</sub></i> is ...
    ```
    To refer to parameters of the model, use the format
    ```#!text/html
@@ -111,7 +113,7 @@ To linearize the equation, set <code>linearize=true</code>.
 <p align="center">
 <img src="modelica://Buildings/Resources/Images/Fluid/FixedResistances/FixedResistanceDpM.png"/>
 </p>
-   ```
+```
    To create new figures, put the source file for the figure, preferably in ```svg``` format, in the same directory as the ```png``` file. ```svg``` files can be created with http://inkscape.org/, which works on any operating system. See for example the file in ```Resources/Images/Examples/Tutorial/SpaceCooling/schematics.svg```.
 1. Add author information to the ```revision``` section.
 1. Run a spell check.
