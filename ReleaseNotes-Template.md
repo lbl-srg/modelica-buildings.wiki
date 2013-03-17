@@ -1,5 +1,5 @@
 Use this template to make a new ReleaseNotes in ```Buildings/package.mo```
-```html
+```modelica
    class Version_X_Y_buildY "Version X.Y build Z"
      extends Modelica.Icons.ReleaseNotes;
        annotation (Documentation(info="<html>
