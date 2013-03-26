@@ -20,24 +20,24 @@ the directory that contains the ```buildingspy``` package as its subdirectory. I
 
 On Linux, if the directory structure is
 
-|-- BuildingsPy
-|   |-- buildingspy
-|   `-- ...
-|-- modelica-buildings
-|   |-- bin
-|   |-- Buildings
-|   `-- ...
+    |-- BuildingsPy
+    |   |-- buildingspy
+    |   `-- ...
+    |-- modelica-buildings
+    |   |-- bin
+    |   |-- Buildings
+    |   `-- ...
 
 then type
 ```bash
 cd [path_to_your_library]/Buildings
-export PYTHONPATH=${PYTHONPATH}:`pwd`/../BuildingsPy:`pwd`/Resources/Python-Sources
+export PYTHONPATH=${PYTHONPATH}:`pwd`/../../BuildingsPy:`pwd`/Resources/Python-Sources
 ../bin/runUnitTests.py [-b]
 ```
 The optional flag ```-b``` runs the script in a batch mode. In this mode, no user input is required if the unit test results changed. No changes in the test results will be stored, but warning messages will be written to the console.
 
 On Windows, set the ```PYTHONPATH``` system variable to the directory ```BuildingsPy```. Execute from a dos prompt 
-```bash
+```dos
 cd [path_to_your_library]\Buildings
 ..\bin\runUnitTests.py [-b]
 ```
