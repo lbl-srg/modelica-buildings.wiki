@@ -70,7 +70,7 @@ To update the user guide, proceed as follows:
 
 1. Type
    ```bash
-   cd vX.Y_buildZ/bie/userGuide
+   cd userGuide
    ```
 1. Either type
    ```bash

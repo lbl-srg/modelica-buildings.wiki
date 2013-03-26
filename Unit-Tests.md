@@ -15,20 +15,31 @@ In addition to ```buildingspy```, the Python packages http://matplotlib.sourcefo
 
 ## Executing the unit tests
 
-On Linux, execute
+Prior to executing the unit tests, the ```PYTHONPATH``` must point to
+the directory that contains the ```buildingspy``` package as its subdirectory. It also needs to point to the directory ```Buildings/Resources/Python-Sources```.
+
+On Linux, if the directory structure is
+
+|-- BuildingsPy
+|   |-- buildingspy
+|   `-- ...
+|-- modelica-buildings
+|   |-- bin
+|   |-- Buildings
+|   `-- ...
+
+then type
 ```bash
-cd [path_to_your_library]/bie/BuildingsPy
-source setenv.sh
-cd [path_to_your_library]/bie/modelica/Buildings
-../../bin/runUnitTests.py [-b]
+cd [path_to_your_library]/Buildings
+export PYTHONPATH=${PYTHONPATH}:`pwd`/../BuildingsPy:`pwd`/Resources/Python-Sources
+../bin/runUnitTests.py [-b]
 ```
-The script ```setenv.sh``` sets the ```PYTHONPATH``` system variable to the directory ```BuildingsPy```.
 The optional flag ```-b``` runs the script in a batch mode. In this mode, no user input is required if the unit test results changed. No changes in the test results will be stored, but warning messages will be written to the console.
 
 On Windows, set the ```PYTHONPATH``` system variable to the directory ```BuildingsPy```. Execute from a dos prompt 
 ```bash
-cd [path_to_your_library]\bie\modelica\Buildings
-..\..\bin\runUnitTests.py [-b]
+cd [path_to_your_library]\Buildings
+..\bin\runUnitTests.py [-b]
 ```
 The script ```runUnitTests.py``` calls a python script that 
 
