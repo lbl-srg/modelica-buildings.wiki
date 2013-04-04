@@ -7,7 +7,7 @@ Making a new release requires administrator permission.
 To make a release of the Modelica library, proceed as follows:
 
 1. Merge all changes to the `release` branch.
-1. Update the first lines in the file `Buildings/package.mo`, such as
+1. On the `release` branch, update the first lines in the file `Buildings/package.mo`, such as
    ```
    annotation (
    version="1.0",
@@ -23,9 +23,14 @@ To make a release of the Modelica library, proceed as follows:
 
    The keyword ```versionDate``` is only changed when ```version``` changes. A new ```versionBuild``` does **not** change ```versionDate```, but it does update ```dateModified``` in the format above, which can be processed by Modelica tools.
 
+1. On the `release` branch, change `README.md` to update the line
+   ```
+   Download [Buildings Library v1.4 build 1 (2013-01-31)](../../archive/v1.4_build1.zip)
+   ```
 1. Make sure that the conversion script, such as ```ConvertModelica_from_0.12.0_to_0.13.mos```, contains all update commands.
 1. Run the script ```bin/checkRelease.py``` to check for invalid syntax.
 1. Run the [unit tests](Unit-Tests).
+1. Regenerate the `help` files from Dymola, and commit the new files to the `release` branch.
 1. Run the script ```makeRelease.py``` with arguments such as
    ```bash
    makeRelease.py --version 1.0 --build 1
@@ -89,4 +94,3 @@ To update the user guide, proceed as follows:
    ```bash
    git checkout master
    ```
-
