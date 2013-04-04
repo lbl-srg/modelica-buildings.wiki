@@ -6,7 +6,7 @@ We use the following branching model:
 | Branch   | Description |
 |----------|-------------|
 | master   | Developments are merged into the master branch when they are complete.
-| featureX | Features are developed on separate branches that are branched from ```master```. <br> Feature branches should have a descriptive name, such as ```solarCollector```. <br> Once a feature is completed, issue a pull request to the ```master``` branch.
+| features  | Features are developed on separate branches that are branched from ```master```. <br> Feature branches should have a descriptive name, such as ```solarCollector```. <br> Once a feature is completed, issue a pull request to the ```master``` branch.
 | release  | Official releases are prepared on this branch. <br> For the releases, the ```Buildings``` directory contains the version number, such as ```Buildings 1.2``` and the ```help``` directory with the html help files. <br> Since the ```Districts``` library is experimental, it is not on the ```release``` branch.
 
 Offical versions are tagged and developed from the ```release``` branch.
