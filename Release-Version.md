@@ -6,8 +6,8 @@ Making a new release requires administrator permission.
 
 To make a release of the Modelica library, proceed as follows:
 
-1. Merge all changes to the master branch.
-1. Update the first lines in the file ```Buildings/package.mo```, such as
+1. Merge all changes to the `release` branch.
+1. Update the first lines in the file `Buildings/package.mo`, such as
    ```
    annotation (
    version="1.0",
