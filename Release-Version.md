@@ -30,7 +30,12 @@ To make a release of the Modelica library, proceed as follows:
 1. Make sure that the conversion script, such as ```ConvertModelica_from_0.12.0_to_0.13.mos```, contains all update commands.
 1. Run the script ```bin/checkRelease.py``` to check for invalid syntax.
 1. Run the [unit tests](Unit-Tests).
-1. Regenerate the `help` files from Dymola, and commit the new files to the `release` branch.
+1. On the `release` branch, regenerate the `help` files from Dymola, run
+   ```bash
+   cd help
+   ../../bin/cleanHTML.py
+   ```
+   and commit the new files.
 1. Run the script ```makeRelease.py``` with arguments such as
    ```bash
    makeRelease.py --version 1.0 --build 1
