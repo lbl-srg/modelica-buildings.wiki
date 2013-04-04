@@ -85,8 +85,8 @@ To update the user guide, proceed as follows:
    make copytowww
    ```
    The second form can be used if ```make linkcheck``` reports broken links because links point to <http://simulationresearch.lbl.gov/modelica/releases/latest/help> and hence files that were added to the current release may not yet be posted under ```latest```.
-1. To change back to the ```develop``` branch, type
+1. To change back to the ```master``` branch, type
    ```bash
-   git checkout develop
+   git checkout master
    ```
 

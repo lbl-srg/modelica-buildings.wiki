@@ -1,8 +1,18 @@
 # Git Information
 
 Below are information for a typical workflow.
-We follow the branching model described in <http://nvie.com/posts/a-successful-git-branching-model>.
-Hence, all development forks of and, once it is tested and stable, merges into the ```develop``` branch. The ```master``` branch only gets updated with code that is close to a release.
+We use the following branching model:
+
+| Branch   | Description |
+--------------------------
+| master   | Developments are merged into the master branch when they are complete.
+
+| featureX | Features are developed on separate branches that are branched from ```master```. Feature branches should have a descriptive name, such as ```solarCollector```.  Once a feature is completed, issue a pull request to the ```master``` branch.
+| release  | Official releases are prepared on this branch. For the releases, the ```Buildings``` directory contains the version number, such as ```Buildings 1.2``` and the ```help``` directory with the html help files. Since the ```Districts``` library is experimental, it is not on the ```release``` branch.
+
+Offical versions are tagged and developed from the ```release``` branch.
+
+Hence, all development forks of and, once it is tested and stable, merges into the ```master``` branch. The ```release``` branch only gets updated with code that is close to a release.
 
 ## Make changes on the master of your own fork
 
@@ -15,26 +25,26 @@ Next, run
 git clone https://github.com/YOUR_LOGIN/modelica-buildings.git
 # Make some changes
 cd modelica-buildings/
-# Add a remote upstream so that you can get changes from the develop branch
+# Add a remote upstream so that you can get changes from the master branch
 git remote add upstream https://github.com/lbl-srg/modelica-buildings.git
 # Fetch upstream changes, without changing local files
 git fetch upstream
 emacs README.md 
 git commit -m "Made changes to README.md" README.md
 # Merge the changes from the upstream master (the main repo) with your local files
-git merge upstream/develop
+git merge upstream/master
 # Push the changes to your repository
 git push
 ```
 
 Finally, on the web interface of your account, issue a _Pull Request_ so that the changes
-are merged to the ```develop``` branch.
+are merged to the ```master``` branch.
 
 
-# Make changes using a branch of the develop branch
+# Make changes using a branch of the master branch
 
-To add a new feature, we branch of from the ```develop``` branch, add the feature, and
-when it is stable, merge it back to the ```develop``` branch. As an example, we show below how
+To add a new feature, we branch of from the ```master``` branch, add the feature, and
+when it is stable, merge it back to the ```master``` branch. As an example, we show below how
 to modify the ```README.md``` file using a branch we call ```updateReadme```.
 ```bash
 git clone https://github.com/lbl-srg/modelica-buildings.git
@@ -45,13 +55,13 @@ git clone https://github.com/lbl-srg/modelica-buildings.git
   Unpacking objects: 100% (68/68), done.
 cd modelica-buildings/
 git branch
-  * develop
-git checkout develop
-  Already on 'develop'
+  * master
+git checkout master
+  Already on 'master'
 git checkout -b updateReadme
   Switched to a new branch 'updateReadme'
 git branch
-    develop
+    master
   * updateReadme
 echo "Added a line in updateReadme" >> README.md 
 git commit -m "Updated README.md" README.md 
@@ -77,8 +87,8 @@ git push
   Total 3 (delta 1), reused 0 (delta 0)
   To https://github.com/lbl-srg/modelica-buildings.git
      25b562c..f8f29c5  updateReadme -> updateReadme
-git checkout develop
-  Switched to branch 'develop'
+git checkout master
+  Switched to branch 'master'
 git merge updateReadme
   Updating 7034cfd..f8f29c5
   Fast-forward
@@ -87,7 +97,7 @@ git merge updateReadme
 git push
   Total 0 (delta 0), reused 0 (delta 0)
   To https://github.com/lbl-srg/modelica-buildings.git
-     7034cfd..f8f29c5  develop -> develop
+     7034cfd..f8f29c5  master -> master
 ```
 
 Note that in the first push command, we used ```git push origin updateReadme```
