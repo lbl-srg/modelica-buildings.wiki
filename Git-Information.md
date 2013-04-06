@@ -8,7 +8,7 @@ We use the following branching model:
 | master   | Developments are merged into the master branch when they are complete.
 | features  | Features are developed on separate branches that are branched from `master`. <br> Feature branches should have a descriptive name, such as `solarCollector`. <br> Once a feature is completed, issue a pull request to the `master` branch.
 | release  | Official releases are prepared on this branch. <br> In this branch, the `Buildings` directory does not contain the version number, as this would make it impossible to automatically merge pull requests through the github web interface. <br> The `Buildings` directory contains the `help` directory with the html help files. <br> Since the `Districts` library is experimental, it is not on the `release` branch.
-| x.y_buildz | These branches include official releases. They are built automatically from the `release` branch and tagged as `vx.y_buildz`. The `Buildings` directory is renamed to include the version number, such as ```Buildings 1.2```. 
+| 1.2_build3 | These branches include official releases. They are built automatically from the `release` branch and tagged as `v1.2_build3`. The `Buildings` directory is renamed to include the version number, such as ```Buildings 1.2```. 
 
 Official versions are tagged and developed from the `release` branch.
 
