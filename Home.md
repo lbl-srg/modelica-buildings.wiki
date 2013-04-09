@@ -6,4 +6,5 @@
 | [Unit tests](wiki/Unit-Tests)                            | How to add models to the unit tests and how to run the unit tests |
 | [Release version](wiki/Release-Version)                  | How to release a new version |
 | [Feature specification](wiki/Feature-Specification) | How to specify a new feature for the library |
+| [Functional requirements](wiki/Functional-Requirements) | Functional requirements for the modeling library |
 
