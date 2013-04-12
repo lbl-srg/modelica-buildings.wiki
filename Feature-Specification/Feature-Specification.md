@@ -2,6 +2,7 @@
 
 * [Model library](Model-Library).
 * [Co-simulation](Co-Simulation-Interfaces) (such as to MATLAB, Simulink, EnergyPlus, TRNSYS, ESP-r).
+* [Fault models](Fault-Models).
 
 # Resources
 
