@@ -43,9 +43,10 @@ are merged to the ```master``` branch.
 
 # Make changes using a branch of the master branch
 
-To add a new feature, we branch of from the ```master``` branch, add the feature, and
-when it is stable, merge it back to the ```master``` branch. As an example, we show below how
-to modify the ```README.md``` file using a branch we call ```updateReadme```.
+To add a new feature, we branch of from the `master` branch, add the feature, and
+when it is stable, issue a pull request from the branch to the `master`. 
+As an example, we show below how
+to modify the `README.md` file using a branch we call `updateReadme`.
 ```bash
 git clone https://github.com/lbl-srg/modelica-buildings.git
   Cloning into 'modelica-buildings'...
@@ -87,23 +88,13 @@ git push
   Total 3 (delta 1), reused 0 (delta 0)
   To https://github.com/lbl-srg/modelica-buildings.git
      25b562c..f8f29c5  updateReadme -> updateReadme
-git checkout master
-  Switched to branch 'master'
-git merge updateReadme
-  Updating 7034cfd..f8f29c5
-  Fast-forward
-   README.md |    2 ++
-   1 file changed, 2 insertions(+)
-git push
-  Total 0 (delta 0), reused 0 (delta 0)
-  To https://github.com/lbl-srg/modelica-buildings.git
-     7034cfd..f8f29c5  master -> master
 ```
+Now, through the web interface, we can make a _Pull Request_ to have the changes merged into the `master`.
 
 Note that in the first push command, we used ```git push origin updateReadme```
 to have the branch pushed to the github servers.
 
-Finally, we delete the branch ```updateReadme``` on the server and the local repository.
+Once the _Pull Request_ is merged into the `master` (typically by Michael), the branch ```updateReadme``` can be deleted on the server and the local repository by typing
 ```bash
 git push origin --delete updateReadme
   To https://github.com/lbl-srg/modelica-buildings.git
