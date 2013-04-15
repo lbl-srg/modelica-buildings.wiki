@@ -36,7 +36,7 @@ To automate post processing, we will provide Python scripts that can extract tim
 ## Unit Tests
 To test component models and to provide to other users examples for possible model use, for each component model there will be a test model that illustrates the component use and that can be automatically run from a Dymola script for unit testing.
 
-See [unit test implementation.](wiki/Unit-Tests)
+See [unit test implementation.](Unit-Tests)
 
 ## Boundary Conditions
 To use TMY3 weather data, a script will be developed that converts TMY3 weather data, obtainable from the [EnergyPlus](http://www.eere.energy.gov/buildings/energyplus/cfm/weather_data3.cfm/region=4_north_and_central_america_wmo_region_4/country=1_usa/cname=USA) weather data web site, to a format that can be efficiently processed by Modelica.
