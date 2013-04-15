@@ -22,8 +22,13 @@ Currently, out of scope are modeling of:
 ## Temporal Resolution
 Different model idealizations will be used: Some models will resolve dynamics with characteristic time constants in the order of seconds, whereas other models will only take slower dynamics into account, or in the limiting case, be steady-state models. What model will be developed depends on the use case and the requirements needed for the particular use case (such as for thermal energy management or design of local feedback control).
 
+Where applicable, a model user should be able to use a dynamic or a steady-state model.
+
 ## Software Interface
-To be able to model a building's thermal response in EnergyPlus and to model supervisory controls in MATLAB/Simulink or in Ptolemy II, we will provide an interface that will allow linking Dymola to the [Building Controls Virtual Test Bed](http://simulationresearch.lbl.gov/bcvtb).
+To be able to model a building's thermal response in EnergyPlus and to model supervisory controls in MATLAB/Simulink or in Ptolemy II, interfaces need to allow linking Modelica models to other simulators using
+* the [Building Controls Virtual Test Bed](http://simulationresearch.lbl.gov/bcvtb).
+* Functional Mockup Units, and
+* direct coupling through Python 2.7 embedded in Modelica.
 
 ## Post-Processing
 To automate post processing, we will provide Python scripts that can extract time series from the Dymola generated output file and from EnergyPlus generated CSV files.
