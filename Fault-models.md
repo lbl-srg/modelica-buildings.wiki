@@ -11,6 +11,7 @@ The implementation should be realized using the Modelica language as it is an op
 ### Leaking economizer dampers
 _Symptom:_ 
 The economizer dampers include the return air damper, the outside air damper and the relief air damper. A leaking return air damper indicates that when the system is operating at 100% outside air condition, a certain amount of return air leaks through the return air damper and mixes with the outside air in the mixing box of an AHU resulting in reduced economizing capability. A leaking outside/relief air damper indicates that when the damper is commanded to be fully close, a certain amount of outdoor air leaks through the outside/relief air damper into the AHU. There are two major consequences causing by this: (1)In cold climate, when the system is off during unoccupied hours, the cold outside air can flow into the unit through the leaking outside/relief air damper and trigger the freezestat, and (2)If the leaking area is large, the outside air intake could be more than needed during non-economizer period.
+
 _Modeling approach:_ 
    
 ### Reverse acting damper
