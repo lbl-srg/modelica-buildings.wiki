@@ -10,7 +10,7 @@ HVAC system faults modeling plays key role in various aspects of the building te
 The implementation should be realized using the Modelica language as it is an open-source language that is well-posed to become the de-facto standard for modeling of dynamic systems. Models formulated in this language can then be used by different [modeling and simulation environments for Modelica](http://www.modelica.org/tools).
 ### Leaking economizer dampers
 _Symptom:_ 
-The economizer dampers include the return air damper, the outside air damper and the relief air damper. A leaking return air damper indicates that when the system is operating at 100% outside air condition, a certain amount of return air leaks through the return air damper and mixes with the outside air in the mixing box of an AHU resulting in reduced economizing capability.   
+The economizer dampers include the return air damper, the outside air damper and the relief air damper. A leaking return air damper indicates that when the system is operating at 100% outside air condition, a certain amount of return air leaks through the return air damper and mixes with the outside air in the mixing box of an AHU resulting in reduced economizing capability. A leaking outside/relief air damper indicates that when the damper is commanded to be fully close, a certain amount of outdoor air leaks through the outside/relief air damper into the AHU. There are two major consequences causing by this 1)   
 ### Reverse acting damper
 ### Stuck damper
 ### Leaking coil valve
