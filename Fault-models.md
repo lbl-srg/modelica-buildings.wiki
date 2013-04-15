@@ -8,15 +8,15 @@ HVAC system faults modeling plays key role in various aspects of the building te
 
 ## Possible Implementation
 The implementation should be realized using the Modelica language as it is an open-source language that is well-posed to become the de-facto standard for modeling of dynamic systems. Models formulated in this language can then be used by different [modeling and simulation environments for Modelica](http://www.modelica.org/tools).
-### Leaking economizer damper
+### Leaking economizer dampers
+_Symptom_The economizer dampers include the return air damper, the outside air damper and the relief air damper. 
 ### Reverse acting damper
 ### Stuck damper
-### Leaking heating coil valve
-### Fouled heating coil
-### Stuck heating coil valve
-### Undersized heating coil
-### Leaking cooling coil valve
-### Fouled cooling coil
+### Leaking coil valve
+### Fouled coil
+### Stuck coil valve
+### Undersized coil
+### Sensor faults
 
 
 ## Actual Implementation
