@@ -26,6 +26,7 @@ Economizer dampers respond to the control command in the opposite moving directi
 
 _**Modeling approach**_
 
+Change the control actions of the PID controller in the model.
 
 ### Stuck damper
 ### Leaking coil valve
