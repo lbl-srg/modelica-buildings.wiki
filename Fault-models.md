@@ -29,6 +29,10 @@ _**Modeling approach**_
 Change the control actions of the PID controller in the model.
 
 ### Stuck damper
+**_Description_**
+
+**_Modeling approach_**
+
 ### Leaking coil valve
 ### Fouled coil
 ### Stuck coil valve
