@@ -37,7 +37,13 @@ Economizer dampers are stuck at a fixed position. This fault has different scena
 
 We will model the fault by fixing the control signal sent to the dampers. 
 
-### Leaking coil valve
+### Leaking control valve
+**_Description_**
+
+The leaking valves can be applied for both heating and cooling coils. 
+
+**_Modeling approach_**
+
 ### Fouled coil
 ### Stuck coil valve
 ### Undersized coil
