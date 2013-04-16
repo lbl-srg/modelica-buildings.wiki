@@ -20,6 +20,11 @@ The flow coefficient of the air damper in the Modelica Buildings Library is mode
 For the loose linkage, a user input "minimum damper closing position" will be use as the minimum control signal y. For the aged seal, the user input of the damper resistance at y=0 should include the impact from the leak of the aged seal.   
     
 ### Reverse acting damper
+_**Description**_
+
+_**Modeling approach**_
+
+
 ### Stuck damper
 ### Leaking coil valve
 ### Fouled coil
