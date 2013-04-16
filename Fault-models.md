@@ -21,7 +21,8 @@ For the loose linkage, a user input "minimum damper closing position" will be us
     
 ### Reverse acting damper
 _**Description**_
-Economizer dampers respond to the control command in the opposite moving direction, i.e. outside/relief air damper is fully closed and return air damper is fully opened when controller calls for 100% outside air.
+
+Economizer dampers respond to the control command in the opposite moving direction, i.e. outside/relief air damper is fully closed and return air damper is fully opened when controller calls for 100% outside air. This can be caused by the inconsistent control actions between the PID controller in the control program and the settings in the actuator.
 
 _**Modeling approach**_
 
