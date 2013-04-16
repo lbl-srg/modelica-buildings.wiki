@@ -31,9 +31,11 @@ Change the control actions of the PID controller in the model.
 ### Stuck damper
 **_Description_**
 
-Economizer dampers are stuck at a fixed position. This fault would have different scenarios. For the case that the economizer dampers are interlinked with a shared actuator, the malfunction actuator will cause the three dampers are stuck in the same time. If the linkage between the actuator and the damper is broken, the damper can be stuck individually. For the case that each economizer damper has its dedicated actuator, the damper stuck will occur individually if either the actuator is malfunction or the linkage is broken.
+Economizer dampers are stuck at a fixed position. This fault has different scenarios. For the case that the economizer dampers are interlinked with a shared actuator, the malfunction actuator will cause the three dampers are stuck in the same time. If the linkage between the actuator and the damper is broken, the damper can be stuck individually. For the case that each economizer damper has its dedicated actuator, the damper will be stuck individually if either the actuator is malfunction or the linkage is broken.
 
 **_Modeling approach_**
+
+We will model the fault by fixing the control signal sent to the dampers. 
 
 ### Leaking coil valve
 ### Fouled coil
