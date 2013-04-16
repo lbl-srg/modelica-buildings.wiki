@@ -14,6 +14,7 @@ The economizer dampers include the return air damper, the outside air damper and
 
 _Modeling approach:_ 
 The flow coefficient of the air damper in the Modelica Buildings Library is modeled as a piecewise function. It consists of three pieces: (1) for yL < y < yU, the damper characteristics is _k=exp(a+b(1-y))_ (y is the control signal, and y=0 means the damper is closed, and y=1 means the damper is open. yL and yU are the low and high bounds that the damper characteristics holds.), and (2)for 0 <= y <= yL and yU <= y <= 1, the damper characteristics is defined by a quadratic polynomial that matches the damper resistance at y=0 and y=yL or y=yU and y=1. The polynomials are such that k(y) is differentiable in y and the derivative is continuous.
+
 For loose linkage, the  
     
 ### Reverse acting damper
