@@ -10,10 +10,10 @@ In Modelica, a user must be able to instantiate a Modelica block
 that sends actuation signals to an actuator.
 The block must have the following parameters 
 
-#. the sample period in seconds,
-#. the time out in seconds,
-#. a data base querry, and
-#. the verbosity level using an enumeration.
+1. the sample period in seconds,
+2. the time out in seconds,
+3. a data base querry, and
+4. the verbosity level using an enumeration.
 
 The same procedure, with a different block, must be used to read data from FLEXLAB.
 
@@ -39,16 +39,16 @@ However, separate blocks must be used to separate the write and read commands.
 In C, there must be separate functions for writing data, and for reading data.
 Both functions must take as a minimum the following input arguments
 
-#. A function pointer to write information messages.
-#. A function pointer to write warning messages.
-#. A function pointer to write error messages.
-#. A time out in seconds.
+1. A function pointer to write information messages.
+2. A function pointer to write warning messages.
+3. A function pointer to write error messages.
+4. A time out in seconds.
 
 The C function pointers are used to propagate messages to the calling program. A tool that calls these messages can then propagate the message to its output device (such as a graphical user interface).
 These function pointers must have the signature
 
 ``` C
-void (*informationMessage)(const char *string,...)
+    void (*informationMessage)(const char *string,...)
 ```
 
 The C functions must write the information (or warning or error) message to this function pointer using, for example,
