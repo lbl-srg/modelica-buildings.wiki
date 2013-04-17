@@ -70,8 +70,14 @@ _Modeling approach_
 
 Introduce an additional input parameter,Pstu, in the existing valve models to represent a stuck valve position. If this input parameter is enabled in the model, the control valve will fix at the position regardless of the control signal it receives.
 
-### Sensor faults
+### Sensor offset
+_Description_
 
+Only constant sensor measurement offset is considered.
+
+_Modeling approach_
+
+Add a fixed value (positive or negative) to the sensor measurement.
 
 ## Actual Implementation
 To be done.
