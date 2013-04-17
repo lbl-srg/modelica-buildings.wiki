@@ -47,7 +47,15 @@ _Modeling approach_
 Three valve characteristics were modeled in the Modelica Buildings Library, i.e. linear, quick open and equal percentage. In each of the models, there is an input parameter, l, for valve leakage (l=Cv(y=0)/Cvs). For linear and quick open valves, this input parameter can be directly used for modeling the valve leakage. However, for the equal percentage valve, the use of the l is tricky since equal percentage valve has two related input parameters, l and R. R is the rangeability defined as R=maximum controllable flow/minimum controllable flow. The l should never exceed 1/R for a normal valve. For a leaking valve with l > 1/R, R = 1.0/l. This approach applies to both two-way and three-way valve models.
 
 ### Fouled coil
-### Stuck coil valve
+_Description_
+
+The fouling impact on the pressure drop is considered in the model.
+
+_Modeling approach_
+
+
+
+### Stuck control valve
 ### Undersized coil
 ### Sensor faults
 
