@@ -44,6 +44,7 @@ A leaking valve is characterized as a higher-than-normal amount of fluid flowing
 
 **_Modeling approach_**
 
+There are three types of control valves modeled in the Modelica Buildings Library, i.e. linear, quick open and equal percentage. 
 
 
 ### Fouled coil
