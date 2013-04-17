@@ -3,6 +3,7 @@
 * [Model library](Model-Library).
 * [Co-simulation](Co-Simulation-Interfaces) (such as to MATLAB, Simulink, EnergyPlus, TRNSYS, ESP-r).
 * [Fault models](Fault-Models).
+* [FLEXLAB Input/Output Functions for Hardware-in-the-Loop Simulation](FLEXLAB-Input-Output.md)
 
 # Resources
 
