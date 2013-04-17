@@ -49,11 +49,15 @@ Three valve characteristics were modeled in the Modelica Buildings Library, i.e.
 ### Fouled coil
 _Description_
 
-The fouling impact on the pressure drop is considered in the model.
+During normal heat exchanger operation with most liquids and some gases a dirt film gradually builds up on the heat-transfer surface. The deposit is referred to as fouling. Its value depends on several factors including the type of fluid, the type of heat exchanger, the fluid temperature, the fluid velocity, and the length of service of the heat exchanger. The fouling impact on the pressure drop is typically negligible since the fouling is normal thin.
 
 _Modeling approach_
 
+This effect can be treated by introducing an additional thermal resistance, termed the fouling factor, Rf(K/W). For the heating coil and cooling coil, the fouling factors in both the water pass (Rfw) and air pass (Rfa) will be considered. Therefore,
 
+Rf = Rfw/Ai + Rfa/Ao (where, Ai is the inner water tube surface area, Ao is the external surface area) 
+
+UAfouling = 1/(Rf + 1/UAcleaning) 
 
 ### Stuck control valve
 ### Undersized coil
