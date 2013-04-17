@@ -53,11 +53,13 @@ During normal heat exchanger operation with most liquids and some gases a dirt f
 
 _Modeling approach_
 
-This effect can be treated by introducing an additional thermal resistance, termed the fouling factor, Rf(K/W). For the heating coil and cooling coil, the fouling factors in both the water pass (Rfw) and air pass (Rfa) will be considered. Therefore,
+This effect can be treated by introducing an additional thermal resistance, termed the fouling factor, Rf(K/W). For the heating coil and cooling coil, the fouling factors in both the water pass (Rfw, m2K/W) and air pass (Rfa, m2K/W) will be considered. The UAfouling is calculated as
+
+UAfouling = 1/(Rf + 1/UAcleaning) 
 
 Rf = Rfw/Ai + Rfa/Ao (where, Ai is the inner water tube surface area, Ao is the external surface area) 
 
-UAfouling = 1/(Rf + 1/UAcleaning) 
+The existing heat exchanger models will have four new input parmaters, Rfw, Rfa, Ai and Ao.
 
 ### Stuck control valve
 ### Undersized coil
