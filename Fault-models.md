@@ -40,9 +40,11 @@ We will model the fault by fixing the control signal sent to the dampers.
 ### Leaking control valve
 **_Description_**
 
-The leaking valves can be applied for both heating and cooling coils. 
+A leaking valve is characterized as a higher-than-normal amount of fluid flowing through a fully closed control valve. The leaking often arises from worn-out valve seat, undersized actuator, leaking diaphragm in pneumatic actuator or debris in the valve.  
 
 **_Modeling approach_**
+
+
 
 ### Fouled coil
 ### Stuck coil valve
