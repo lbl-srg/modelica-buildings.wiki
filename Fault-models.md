@@ -62,7 +62,14 @@ Rf = Rfw/Ai + Rfa/Ao (where, Ai is the inner water tube surface area, Ao is the 
 The existing heat exchanger models will have four new input parmaters, Rfw, Rfa, Ai and Ao.
 
 ### Stuck control valve
-### Undersized coil
+_Description_
+
+The control valve is stuck at a fixed position due to malfunction actuators or loosely coupled actuator with the valve stem.
+
+_Modeling approach_
+
+Introduce an addition input parameter,Pstu, in the existing valve models to represent a stuck valve position independent of the control signal it receives.
+
 ### Sensor faults
 
 
