@@ -73,8 +73,8 @@ model Damper
     __Dymola_Commands(file="modelica://Buildings/Resources/Scripts/Dymola/Fluid/Actuators/Examples/Damper.mos" 
                       "Simulate and plot"));
 ```
-The `__Dymola_Commands` annotation will add an item to Dymola's pull-down menu. 
 The `StopTime` annotation will add the model to the unit tests of OpenModelica.
+The `__Dymola_Commands` annotation will add an item to Dymola's pull-down menu. 
 The Modelica script needs to contain a plot command that plots model results. Only plotted results will be included in when comparing the new results with reference results. For example, the script to run the unit test for the model ```Damper``` is as follows:
 ```
 simulateModel("Buildings.Fluid.Actuators.Examples.Damper", method="dassl", resultFile="Damper");
