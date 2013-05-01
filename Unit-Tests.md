@@ -57,23 +57,25 @@ If no errors occurred during the unit tests, then the script returns 0. Otherwis
 
 # How to include models as part of the unit tests
 
-To enable an automatic unit test, a model developer needs to 
+To enable an automatic unit test, a model developer needs to do the following:
 
-1. provide a Modelica model in the ```Examples``` package,
-1. provide a Modelica script in ```Buildings/Resources/Scripts/Dymola/.../Examples```. This script needs to run the model and it needs to plot results. 
-1. commit to git the new reference results that are generated in ```Buildings/Resources/ReferenceResults/Dymola``` when running the unit tests.
+1. Provide a Modelica model in the ```Examples``` package.
+1. Provide a Modelica script in ```Buildings/Resources/Scripts/Dymola/.../Examples```. This script needs to run the model and it needs to plot results. 
+1. Commit to git the new reference results that are generated in ```Buildings/Resources/ReferenceResults/Dymola``` when running the unit tests.
 
 The Modelica script must be in such a way that it can be run from the top-level directory of the _Buildings_ library. See any of the example files that are in the directories ```Examples``` of the library.
 
-For convenience, although not required for automatic unit testing, each example model should have an entry of the form
+Each example model must have an entry of the form
 ```modelica
 model Damper
   annotation(Diagram, 
+    experiment(StopTime=3600.0),
     __Dymola_Commands(file="modelica://Buildings/Resources/Scripts/Dymola/Fluid/Actuators/Examples/Damper.mos" 
-                           "Simulate and plot"));
+                      "Simulate and plot"));
 ```
-This will add an item to Dymola's pull-down menu. The Modelica script needs to contain a plot command that plots model results. Only plotted results will be included in when comparing the new results with reference results.
-For example, the script to run the unit test for the model ```Damper``` is as follows:
+The `__Dymola_Commands` annotation will add an item to Dymola's pull-down menu. 
+The `StopTime` annotation will add the model to the unit tests of OpenModelica.
+The Modelica script needs to contain a plot command that plots model results. Only plotted results will be included in when comparing the new results with reference results. For example, the script to run the unit test for the model ```Damper``` is as follows:
 ```
 simulateModel("Buildings.Fluid.Actuators.Examples.Damper", method="dassl", resultFile="Damper");
  createPlot(id = 4,
