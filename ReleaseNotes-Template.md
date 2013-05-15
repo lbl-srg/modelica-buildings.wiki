@@ -113,7 +113,7 @@ units are wrong or errors in documentation):
 <!-- Github issues -->
 <p>
 The following
-<a href=\\"https://github.com/lbl-srg/modelica-buildings/issues">issues</a>
+<a href=\\"https://github.com/lbl-srg/modelica-buildings/issues\\">issues</a>
 have been fixed:
 </p>
 <table border=\\"1\\" cellspacing=0 cellpadding=2 style=\\"border-collapse:collapse;\\">
