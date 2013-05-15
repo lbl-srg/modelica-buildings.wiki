@@ -32,8 +32,7 @@ To make a release of the Modelica library, proceed as follows:
 1. Run the [unit tests](Unit-Tests).
 1. On the `release` branch, regenerate the `help` files from Dymola, run
    ```bash
-   cd help
-   ../../bin/cleanHTML.py
+   ../bin/cleanHTML.py
    ```
    and commit the new files.
 1. Run the script ```makeRelease.py``` with arguments such as
