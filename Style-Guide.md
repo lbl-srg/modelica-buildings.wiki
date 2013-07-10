@@ -84,7 +84,7 @@ parameter Types.Dynamics substanceDynamics=energyDynamics
    The polynomial has the form
    </p>
    <p align="center" style="font-style:italic;">
-   y = a<sub>1</sub> + a<sub>2</sub> x + a<sub>3</sub> x<sup>2</sup> + ...
+   y = a<sub>1</sub> + a<sub>2</sub> x + a<sub>3</sub> x<sup>2</sup> + ...,
    </p>
    <p>
    where <i>a<sub>1</sub></i> is ...
@@ -96,7 +96,7 @@ To linearize the equation, set <code>linearize=true</code>.
    To format tables, use
    ```html
 <p>
-  <table border="1" cellspacing=0 cellpadding=2 style="border-collapse:collapse;">
+  <table summary="summary" border="1" cellspacing=0 cellpadding=2 style="border-collapse:collapse;">
   <tr>
       <th>Header 1</th>
       <th>Header 2</th>
@@ -110,9 +110,13 @@ To linearize the equation, set <code>linearize=true</code>.
    ```
    To include figures, place the figure into a directory in ```Buildings/Resources/Images/``` that has the same name as the full package. For example, use
 ```html
-<p align="center">
-<img src="modelica://Buildings/Resources/Images/Fluid/FixedResistances/FixedResistanceDpM.png"/>
+...
 </p>
+<p align="center">
+<img alt="Image of ..." src="modelica://Buildings/Resources/Images/Fluid/FixedResistances/FixedResistanceDpM.png"/>
+</p>
+<p>
+...
 ```
    To create new figures, put the source file for the figure, preferably in ```svg``` format, in the same directory as the ```png``` file. ```svg``` files can be created with http://inkscape.org/, which works on any operating system. See for example the file in ```Resources/Images/Examples/Tutorial/SpaceCooling/schematics.svg```.
 1. Add author information to the ```revision``` section.
