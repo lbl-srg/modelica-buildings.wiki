@@ -30,6 +30,13 @@ To make a release of the Modelica library, proceed as follows:
 1. Make sure that the conversion script, such as ```ConvertModelica_from_0.12.0_to_0.13.mos```, contains all update commands.
 1. Run the script ```bin/checkRelease.py``` to check for invalid syntax.
 1. Run the [unit tests](Unit-Tests).
+1. Update the user guide by typing
+   ```bash
+   cd Buildings/Resources/Documentation/userGuide
+   make html
+   make linkcheck
+   make copytowww
+   ```
 1. On the `release` branch, regenerate the `help` files from Dymola, run
    ```bash
    ../bin/cleanHTML.py
@@ -72,16 +79,20 @@ To make a release of the Modelica library, proceed as follows:
        Version 1.4 build1</a>(xxx, 2013)</li>
        </li>
       ```
+1. To change back to the ```master``` branch, type
+   ```bash
+   git checkout master
+   ```
 
 ## User Guide
 
-To update the user guide, proceed as follows:
+To update only the user guide, proceed as follows:
 
 1. Type
    ```bash
    git checkout master
    git pull
-   cd userGuide
+   cd Buildings/Resources/Documentation/userGuide
    ```
 1. Either type
    ```bash
@@ -94,7 +105,3 @@ To update the user guide, proceed as follows:
    make copytowww
    ```
    The second form can be used if ```make linkcheck``` reports broken links because links point to <http://simulationresearch.lbl.gov/modelica/releases/latest/help> and hence files that were added to the current release may not yet be posted under ```latest```.
-1. To change back to the ```master``` branch, type
-   ```bash
-   git checkout master
-   ```
