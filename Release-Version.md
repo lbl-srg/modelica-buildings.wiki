@@ -25,7 +25,7 @@ To make a release of the Modelica library, proceed as follows:
 
 1. On the `release` branch, change `README.md` to update the line
    ```
-   Download [Buildings Library v1.4 build 1 (2013-01-31)](https://github.com/lbl-srg/modelica-buildings/archive/v1.4+build.1.zip)
+   Download [Buildings Library v 1.4 build 1 (2013-01-31)](https://github.com/lbl-srg/modelica-buildings/archive/v1.4+build.1.zip)
    ```
 1. Make sure that the conversion script, such as ```ConvertModelica_from_0.12.0_to_0.13.mos```, contains all update commands.
 1. Run the script ```bin/checkRelease.py``` to check for invalid syntax.
