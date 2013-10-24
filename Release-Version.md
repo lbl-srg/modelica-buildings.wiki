@@ -37,7 +37,8 @@ To make a release of the Modelica library, proceed as follows:
    make linkcheck
    make copytowww
    ```
-1. On the `release` branch, regenerate the `help` files from Dymola, run
+1. On the `release` branch, regenerate the `help` files from Dymola.
+1. Run
    ```bash
    ../bin/cleanHTML.py
    ```
