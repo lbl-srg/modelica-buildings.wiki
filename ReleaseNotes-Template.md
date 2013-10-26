@@ -10,7 +10,7 @@ Version X.Y build Z is ... xxx
 <p>
 The following <b style=\\"color:blue\\">new libraries</b> have been added:
 </p>
-<table border=\\"1\\" cellspacing=0 cellpadding=2>
+<table class=\\"releaseTable\\" summary=\\"summary\\" border=\\"1\\" cellspacing=0 cellpadding=2>
 <tr><td valign=\\"top\\">xxx
     </td>
     <td valign=\\"top\\">xxx.
@@ -23,7 +23,7 @@ The following <b style=\\"color:blue\\">new libraries</b> have been added:
 The following <b style=\\"color:blue\\">new components</b> have been added
 to <b style=\\"color:blue\\">existing</b> libraries:
 </p>
-<table border=\\"1\\" cellspacing=0 cellpadding=2 style=\\"border-collapse:collapse;\\">
+<table class=\\"releaseTable\\" summary=\\"summary\\" border=\\"1\\" cellspacing=0 cellpadding=2 style=\\"border-collapse:collapse;\\">
 <tr><td colspan=\\"2\\"><b>xxx</b>
     </td>
 </tr>
@@ -40,7 +40,7 @@ The following <b style=\\"color:blue\\">existing components</b>
 have been <b style=\\"color:blue\\">improved</b> in a
 <b style=\\"color:blue\\">backward compatible</b> way:
 </p>
-<table border=\\"1\\" cellspacing=0 cellpadding=2 style=\\"border-collapse:collapse;\\">
+<table class=\\"releaseTable\\" summary=\\"summary\\" border=\\"1\\" cellspacing=0 cellpadding=2 style=\\"border-collapse:collapse;\\">
 <tr><td colspan=\\"2\\"><b>xxx</b>
     </td>
 </tr>
@@ -65,7 +65,7 @@ The following <b style=\\"color:blue\\">existing components</b>
 have been <b style=\\"color:blue\\">improved</b> in a
 <b style=\\"color:blue\\">non-backward compatible</b> way:
 </p>
-<table border=\\"1\\" cellspacing=0 cellpadding=2 style=\\"border-collapse:collapse;\\">
+<table class=\\"releaseTable\\" summary=\\"summary\\" border=\\"1\\" cellspacing=0 cellpadding=2 style=\\"border-collapse:collapse;\\">
 
 <tr><td colspan=\\"2\\"><b>xxx</b>
     </td>
@@ -82,7 +82,7 @@ have been <b style=\\"color:blue\\">improved</b> in a
 The following <b style=\\"color:red\\">critical errors</b> have been fixed (i.e., errors
 that can lead to wrong simulation results):
 </p>
-<table border=\\"1\\" cellspacing=0 cellpadding=2 style=\\"border-collapse:collapse;\\">
+<table class=\\"releaseTable\\" summary=\\"summary\\" border=\\"1\\" cellspacing=0 cellpadding=2 style=\\"border-collapse:collapse;\\">
 <tr><td colspan=\\"2\\"><b>xxx</b>
     </td>
 </tr>
@@ -99,7 +99,7 @@ The following <b style=\\"color:red\\">uncritical errors</b> have been fixed (i.
 that do <b style=\\"color:red\\">not</b> lead to wrong simulation results, e.g.,
 units are wrong or errors in documentation):
 </p>
-<table border=\\"1\\" cellspacing=0 cellpadding=2 style=\\"border-collapse:collapse;\\">
+<table class=\\"releaseTable\\" summary=\\"summary\\" border=\\"1\\" cellspacing=0 cellpadding=2 style=\\"border-collapse:collapse;\\">
 <tr><td colspan=\\"2\\"><b>xxx</b>
     </td>
 </tr>
