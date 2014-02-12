@@ -105,4 +105,4 @@ To update only the user guide, proceed as follows:
    make linkcheck
    make copytowww
    ```
-   The second form can be used if ```make linkcheck``` reports broken links because links point to <http://simulationresearch.lbl.gov/modelica/releases/latest/help> and hence files that were added to the current release may not yet be posted under ```latest```.
+   The second form can be used if ```make linkcheck``` reports broken links because links point to <http://simulationresearch.lbl.gov/modelica/releases/latest/help/Buildings.html> and hence files that were added to the current release may not yet be posted under ```latest```.
