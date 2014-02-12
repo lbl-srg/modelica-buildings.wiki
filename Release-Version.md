@@ -50,7 +50,7 @@ To make a release of the Modelica library, proceed as follows:
 1. Copy the files to the web server using the script ```postBuildingsTagToSrg.sh```.
 1. Update http://simulationresearch.lbl.gov/modelica/Download.
 1. Update the web link using
-   ```bash
+   ```
    cd /usr/local/www/simulationresearch/modelica/releases
    rm latest
    ln -s vX.Y+build.Z latest
