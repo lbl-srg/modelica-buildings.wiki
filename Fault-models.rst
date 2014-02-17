@@ -1,6 +1,3 @@
-Fault Models
-============
-
 Summary
 -------
 
