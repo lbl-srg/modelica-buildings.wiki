@@ -1,5 +1,7 @@
-Feature Specification
-=====================
+Introduction
+============
+
+This page specifies the following features:
 
 -  `Model library <Model-Library>`__.
 -  `Co-simulation <Co-Simulation-Interfaces>`__ (such as to MATLAB,
