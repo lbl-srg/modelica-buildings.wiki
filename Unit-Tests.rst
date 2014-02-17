@@ -1,3 +1,6 @@
+Introduction
+============
+
 For each model of the ``Buildings`` library, there is an example model
 that illustrates its use and that is used for running automatic unit
 test. It is recommended to run the unit tests frequently when modifying

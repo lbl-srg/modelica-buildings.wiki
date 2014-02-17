@@ -1,4 +1,4 @@
-# Implementation of Function Derivatives
+# Implementation
 
 For some functions, a Modelica translator may not be able to differentiate the function symbolically. In this situation, a user can implement the derivative of the function to avoid the need for numerical differentiation. How to implement the derivative of a function is described in the Modelica Language Specification. An example implementation can be found in [```Buildings.Utilities.Math.Functions.polynomial```](http://simulationresearch.lbl.gov/modelica/releases/latest/help/Buildings_Utilities_Math_Functions.html#Buildings.Utilities.Math.Functions.polynomial).
 

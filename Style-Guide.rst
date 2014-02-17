@@ -1,5 +1,5 @@
-Style Guide for the Buildings library
-=====================================
+Introduction
+============
 
 This page provides a check list that should be used when contributing a
 new class (model, block, function etc.) to the library.

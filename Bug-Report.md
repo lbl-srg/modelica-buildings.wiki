@@ -1,5 +1,3 @@
-# Bug Report
-
 If you find a bug in the Buildings library, please follow these steps:  
 
 1. Update your Buildings library to the newest version posted on <http://simulationresearch.lbl.gov/modelica/Download>

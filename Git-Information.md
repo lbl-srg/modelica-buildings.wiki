@@ -1,4 +1,4 @@
-# Git Information
+# Structure of branches
 
 Below are information for a typical workflow.
 We use the following branching model:
