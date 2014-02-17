@@ -1,6 +1,3 @@
-FLEXLAB Input/Output Functions for Hardware-in-the-Loop Simulation
-==================================================================
-
 Summary
 -------
 
