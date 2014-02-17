@@ -3,12 +3,12 @@ Introduction
 
 This page specifies the following features:
 
--  `Model library <Model-Library>`__.
--  `Co-simulation <Co-Simulation-Interfaces>`__ (such as to MATLAB,
+-  `Model library <Model-Library>`_.
+-  `Co-simulation <Co-Simulation-Interfaces>`_ (such as to MATLAB,
    Simulink, EnergyPlus, TRNSYS, ESP-r).
--  `Fault models <Fault-Models>`__.
+-  `Fault models <Fault-Models>`_.
 -  `FLEXLAB Input/Output Functions for Hardware-in-the-Loop
-   Simulation <FLEXLAB-Input-Output>`__
+   Simulation <FLEXLAB-Input-Output>`_
 
 Resources
 =========
