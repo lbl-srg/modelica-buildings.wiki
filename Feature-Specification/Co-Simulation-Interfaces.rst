@@ -1,6 +1,3 @@
-Co-Simulation Interfaces
-========================
-
 Summary
 -------
 
