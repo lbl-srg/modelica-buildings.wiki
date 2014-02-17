@@ -3,7 +3,7 @@ Summary
 
 This feature and requirement specification describes how to exchange
 data with actuators, sensors and the data acquisition system for
-`FLEXLAB <http://flexlab.lbl.gov/>`__ to enable hardware-in-the-loop
+`FLEXLAB <http://flexlab.lbl.gov/>`_ to enable hardware-in-the-loop
 simulations. The feature specification and requirements are separated
 into sections that are specific to Modelica and to the C-functions that
 implement the communication with FLEXLAB. This is done to allow using
@@ -56,7 +56,7 @@ Modelica
 
 In Modelica, the sampling can be implemented using a similar construct
 as is used in the `Python
-block <https://github.com/lbl-srg/modelica-buildings/blob/master/Buildings/Utilities/IO/Python27/Real_Real.mo>`__.
+block <https://github.com/lbl-srg/modelica-buildings/blob/master/Buildings/Utilities/IO/Python27/Real_Real.mo>`_.
 However, separate blocks must be used to separate the write and read
 commands.
 
@@ -89,7 +89,7 @@ to this function pointer using, for example,
     (*informationMessage)("Wrote to the sensor '%s'.\n", sensorName);
 
 For an example implementation, see the function
-`pythonExchangeValuesNoModelica.c <https://github.com/lbl-srg/modelica-buildings/blob/master/Buildings/Resources/src/python/pythonInterpreter.c>`__.
+`pythonExchangeValuesNoModelica.c <https://github.com/lbl-srg/modelica-buildings/blob/master/Buildings/Resources/src/python/pythonInterpreter.c>`_.
 
 In case of communication failure, the functions must return after the
 time out period elapsed.
@@ -146,7 +146,7 @@ only be 64 bit). The source code must be released under the BSD license.
 
 It is recommended to use the following construct in the Makefile. The
 recommendation below is adapted from the `Modelica Specification
-3.3 <https://www.modelica.org/documents/ModelicaSpec33.pdf>`__.
+3.3 <https://www.modelica.org/documents/ModelicaSpec33.pdf>`_.
 
 ::
 
