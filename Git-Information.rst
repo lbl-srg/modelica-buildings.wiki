@@ -4,17 +4,27 @@ Structure of branches
 Below are information for a typical workflow. We use the following
 branching model:
 
-+---------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| Branch        | Description                                                                                                                                                                                                                                                                                                                                                                                                           |
-+===============+=======================================================================================================================================================================================================================================================================================================================================================================================================================+
-| master        | Developments are merged into the master branch when they are complete.                                                                                                                                                                                                                                                                                                                                                |
-+---------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| features      | Features are developed on separate branches that are branched from ``master``. Feature branches should have a descriptive name, such as ``solarCollector``. Once a feature is completed, issue a pull request to the ``master`` branch.                                                                                                                                                                               |
-+---------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| release       | Official releases are prepared on this branch. In this branch, the ``Buildings`` directory does not contain the version number, as this would make it impossible to automatically merge pull requests through the github web interface. The ``Buildings`` directory contains the ``help`` directory with the html help files. Since the ``Districts`` library is experimental, it is not on the ``release`` branch.   |
-+---------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| 1.2\_build3   | These branches include official releases. They are built automatically from the ``release`` branch and tagged as ``v1.2_build3``. The ``Buildings`` directory is renamed to include the version number, such as ``Buildings 1.2``.                                                                                                                                                                                    |
-+---------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
++---------------+---------------------------------------------------------------------------------+
+| Branch        | Description                                                                     |
++===============+=================================================================================+
+| master        | Developments are merged into the master branch when they are complete.          |
++---------------+---------------------------------------------------------------------------------+
+| features      | Features are developed on separate branches that are branched from ``master``.  |
+|               | Feature branches should have a descriptive name, such as ``solarCollector``.    |
+|               | Once a feature is completed, issue a pull request to the ``master`` branch.     |
++---------------+---------------------------------------------------------------------------------+
+| release       | Official releases are prepared on this branch. In this branch, the              |
+|               | ``Buildings`` directory does not contain the version number,                    |
+|               | as this would make it impossible to automatically merge pull requests           |
+|               | through the github web interface.                                               |
+|               | The ``Buildings`` directory contains the ``help`` directory with the html       |
+|               | help files.                                                                     |
++---------------+---------------------------------------------------------------------------------+
+| 1.5+build.1   | These branches include official releases. They are built automatically          |
+|               | from the ``release`` branch and tagged as ``1.5+build.1``.                      |
+|               | The ``Buildings`` directory is renamed to include the version number, such as   |
+|               | ``Buildings 1.5``.                                                              |
++---------------+---------------------------------------------------------------------------------+
 
 Official versions are tagged and developed from the ``release`` branch.
 
