@@ -7,13 +7,13 @@ implement the derivative of the function to avoid the need for numerical
 differentiation. How to implement the derivative of a function is
 described in the Modelica Language Specification. An example
 implementation can be found in
-```Buildings.Utilities.Math.Functions.polynomial`` <http://simulationresearch.lbl.gov/modelica/releases/latest/help/Buildings_Utilities_Math_Functions.html#Buildings.Utilities.Math.Functions.polynomial>`__.
+`Buildings.Utilities.Math.Functions.polynomial <http://simulationresearch.lbl.gov/modelica/releases/latest/help/Buildings_Utilities_Math_Functions.html#Buildings.Utilities.Math.Functions.polynomial>`_.
 
 When providing a function derivative, a unit test must be provided that
 ensures that the implementation of the derivative is correct. A unit
 test need to fail if the provided derivative is incorrect. An example of
 such a unit test is
-```Buildings.Utilities.Math.Functions.Examples.PolynomialDerivativeCheck`` <http://simulationresearch.lbl.gov/modelica/releases/latest/help/Buildings_Utilities_Math_Functions_Examples.html#Buildings.Utilities.Math.Functions.Examples.PolynomialDerivativeCheck>`__,
+`Buildings.Utilities.Math.Functions.Examples.PolynomialDerivativeCheck <http://simulationresearch.lbl.gov/modelica/releases/latest/help/Buildings_Utilities_Math_Functions_Examples.html#Buildings.Utilities.Math.Functions.Examples.PolynomialDerivativeCheck>`_,
 which is as follows
 
 ::
