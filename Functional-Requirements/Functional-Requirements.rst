@@ -74,7 +74,7 @@ possible model use, for each component model there will be a test model
 that illustrates the component use and that can be automatically run
 from a Dymola script for unit testing.
 
-See `unit test implementation. <Unit-Tests>`_.
+See `unit test implementation <Unit-Tests>`_.
 
 Boundary Conditions
 -------------------
