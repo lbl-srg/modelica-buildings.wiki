@@ -16,8 +16,12 @@ The implementation should be realized using the Modelica language as it
 is an open-source language that is well-posed to become the de-facto
 standard for modeling of dynamic systems. Models formulated in this
 language can then be used by different `modeling and simulation
-environments for Modelica <http://www.modelica.org/tools>`__. ###
-Leaking economizer dampers *Description*
+environments for Modelica <http://www.modelica.org/tools>. 
+
+Leaking economizer dampers
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+ *Description*
 
 The economizer dampers include the return air damper, the outside air
 damper and the relief air damper. The leaks can be caused by the aged
