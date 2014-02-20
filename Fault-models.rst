@@ -6,8 +6,7 @@ building technology development. A collection of component and
 operational faults will be developed in the Modelica Buildings Library.
 The aim is to provide basic models of common HVAC faults in building
 energy simulation to address the needs for: \* Modeling a realistic HVAC
-system with faults \* Fault detection and diagnosis \* Training and
-education
+system with faults \* Fault detection and diagnosis \* Training and education
 
 Possible Implementation
 -----------------------
