@@ -21,7 +21,7 @@ environments for Modelica <http://www.modelica.org/tools>.
 Leaking economizer dampers
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
- *Description*
+*Description*
 
 The economizer dampers include the return air damper, the outside air
 damper and the relief air damper. The leaks can be caused by the aged
