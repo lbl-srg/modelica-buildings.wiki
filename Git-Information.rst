@@ -7,8 +7,8 @@ github cheat sheet: https://github.com/tiimgreen/github-cheat-sheet/blob/master/
 
 
 
-Structure of branches
-=====================
+Structure of branches used in the Buildings library
+===================================================
 
 Below are information for a typical workflow. We use the following
 branching model:
