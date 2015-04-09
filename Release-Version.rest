@@ -15,8 +15,7 @@ To make a release of the Modelica library, proceed as follows:
    .. code-block:: modelica
 
       annotation (
-      version="1.0",
-      versionBuild=2,
+      version="1.0.0",
       versionDate="2011-11-04",
       dateModified = "2011-12-08",
       uses(Modelica(version="3.2")),
@@ -24,15 +23,15 @@ To make a release of the Modelica library, proceed as follows:
         from(version="0.12",
              script="modelica://Buildings/Resources/Scripts/Dymola/ConvertModelica_from_0.12.0_to_0.13.mos")),
 
-   Use ``versionBuild=0`` prior to any release, ``versionBuild=1`` for
-   the first release of a version, and increment it for every release of
-   a bug fix that is compatible with previous releases of the same
-   version number.
+   We use semantic versioning as described at http://semver.org/.
+   Hence, major version X (X.y.z | X > 0) MUST be incremented 
+   if any backwards incompatible changes are introduced to the public API
 
-   The keyword ``versionDate`` is only changed when ``version`` changes. A
-   new ``versionBuild`` does **not** change ``versionDate``, but it does
-   update ``dateModified`` in the format above, which can be processed by
+   The keyword ``versionDate`` is only changed when the second digit of ``version`` changes.
+   The keyword ``dateModified`` is changed with each new patch.
+   Use the date format above, which can be processed by
    Modelica tools.
+   The keyword ``versionBuild`` is no longer used.
 
 #. On the ``release`` branch, change ``README.md`` to update the line
 
