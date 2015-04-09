@@ -24,7 +24,7 @@ To make a release of the Modelica library, proceed as follows:
              script="modelica://Buildings/Resources/Scripts/Dymola/ConvertModelica_from_0.12.0_to_0.13.mos")),
 
    We use semantic versioning as described at http://semver.org/.
-   Hence, major version X (X.y.z | X > 0) MUST be incremented 
+   Hence, major version X (X.y.z | X > 0) must be incremented 
    if any backwards incompatible changes are introduced to the public API
 
    The keyword ``versionDate`` is only changed when the second digit of ``version`` changes.
@@ -37,10 +37,14 @@ To make a release of the Modelica library, proceed as follows:
 
    .. code-block:: modelica
 
-      Download [Buildings Library 1.4 build 1 (2013-01-31)](https://github.com/lbl-srg/modelica-buildings/archive/v1.4+build.1.zip)
+      Download [Buildings Library 1.4.1 (2013-01-31)](https://github.com/lbl-srg/modelica-buildings/archive/v1.4.1.zip)
+
+   For release candidate 1 of version 2.0.0, use
+
+      Download [Buildings Library 2.0.0-rc.1 (2015-04-09)](https://github.com/lbl-srg/modelica-buildings/archive/v2.0.0-rc.1.zip)
 
 #. Make sure that the conversion script, such as
-   ``ConvertModelica_from_0.12.0_to_0.13.mos``, contains all update
+   ``ConvertBuildings_from_1.6_to_2.0.mos``, contains all update
    commands.
 #. Run the script ``bin/checkRelease.py`` to check for invalid syntax.
 #. Run the `unit tests <Unit-Tests>`_.
@@ -67,7 +71,15 @@ To make a release of the Modelica library, proceed as follows:
 
    .. code-block:: bash
 
-      makeRelease.py --version 1.0 --build 1
+      makeRelease.py --version 1.0.0
+
+   or
+
+   .. code-block:: bash
+
+      makeRelease.py --version 1.0.0-rc.1
+
+
 
 #. Copy the files to the web server using the script
    ``postBuildingsTagToSrg.sh``.
@@ -88,8 +100,7 @@ To make a release of the Modelica library, proceed as follows:
    .. code-block:: modelica
 
       annotation (
-      version="1.1",
-      versionBuild=0,
+      version="1.1.1",
       versionDate="2011-11-04",
       dateModified="2011-12-07",
       uses(Modelica(version="3.2")),
@@ -106,8 +117,8 @@ To make a release of the Modelica library, proceed as follows:
       <p>
       <ul>
       <li>
-      <a href="modelica://Buildings.UsersGuide.ReleaseNotes.Version_1_4_build1">
-      Version 1.4 build1</a>(xxx, 2013)
+      <a href="modelica://Buildings.UsersGuide.ReleaseNotes.Version_1_4_1">
+      Version 1.4.1</a>(xxx, 2013)
       </li>
       </li>
 
