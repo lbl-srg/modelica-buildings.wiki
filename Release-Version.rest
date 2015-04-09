@@ -41,6 +41,8 @@ To make a release of the Modelica library, proceed as follows:
 
    For release candidate 1 of version 2.0.0, use
 
+   .. code-block:: modelica
+
       Download [Buildings Library 2.0.0-rc.1 (2015-04-09)](https://github.com/lbl-srg/modelica-buildings/archive/v2.0.0-rc.1.zip)
 
 #. Make sure that the conversion script, such as
