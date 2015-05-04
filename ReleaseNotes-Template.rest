@@ -2,11 +2,11 @@ Use this template to make a new ReleaseNotes in ``Buildings/package.mo``
 
 .. code:: modelica
 
-   class Version_X_Y_buildY "Version X.Y build Z"
+   class Version_X_Y_Z "Version X.Y.Z"
      extends Modelica.Icons.ReleaseNotes;
        annotation (Documentation(info="<html>
    <p>
-   Version X.Y build Z is ... xxx
+   Version X.Y.Z is ... xxx
    </p>
    <!-- New libraries -->
    <p>
@@ -105,22 +105,6 @@ Use this template to make a new ReleaseNotes in ``Buildings/package.mo``
        </td>
    </tr>
    </table>
-   <!-- Github issues -->
-   <p>
-   The following
-   <a href=\\"https://github.com/lbl-srg/modelica-buildings/issues\\">issues</a>
-   have been fixed:
-   </p>
-   <table border=\\"1\\" summary=\\"github issues\\" cellspacing=0 cellpadding=2 style=\\"border-collapse:collapse;\\">
-   <tr><td colspan=\\"2\\"><b>xxx</b>
-       </td>
-   </tr>
-   <tr><td valign=\\"top\\"><a href=\\"https://github.com/lbl-srg/modelica-buildings/issues/xxx\\">#xxx</a>
-       </td>
-       <td valign=\\"top\\">xxx.
-       </td>
-   </tr>
-   </table>
    <p>
    Note:
    </p>
@@ -130,5 +114,5 @@ Use this template to make a new ReleaseNotes in ``Buildings/package.mo``
    </li>
    </ul>
    </html>"));
-   end Version_X_Y_buildY;
+   end Version_X_Y_Z;
 
