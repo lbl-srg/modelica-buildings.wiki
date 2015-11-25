@@ -2,8 +2,8 @@ This page describes the workflow for changing source code and documentation.
 Code changes should be done as follows:
 
 #. Open a new issue, and assign it to the one who can address it (which may be you).
-#. Make a new branch starting from the ``master`` branch. Call this branch something 
-   like ``issue17_enthalpySensor``, that is, use the issue number and 
+#. Make a new branch starting from the ``master`` branch. Call this branch something
+   like ``issue17_enthalpySensor``, that is, use the issue number and
    a brief description of the revised feature.
 #. Document your changes on the issue tracker and implement them on the branch.
 #. If you correct a bug, it is good practice to implement a unit tests that reproduces the
@@ -23,8 +23,6 @@ Code changes should be done as follows:
    #. assign the issue to @mwetter for review and for merging it the master branch.
 
 #. When reviewing other's code, add your comments on the issue tracker.
-#. If the revisions are reviewed and correct, merge the pull requests to the master, 
-   delete the branch and close the ticket. 
+#. If the revisions are reviewed and correct, merge the pull requests to the master,
+   delete the branch and close the ticket.
    If the revisions need further work, assign the issue to the original author.
-
-
