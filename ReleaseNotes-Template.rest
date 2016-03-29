@@ -5,9 +5,11 @@ Use this template to make a new ReleaseNotes in ``Buildings/package.mo``
    class Version_X_Y_Z "Version X.Y.Z"
      extends Modelica.Icons.ReleaseNotes;
        annotation (Documentation(info="<html>
+   <div class=\\"release-summary\\">
    <p>
    Version X.Y.Z is ... xxx
    </p>
+   </div>
    <!-- New libraries -->
    <p>
    The following <b style=\\"color:blue\\">new libraries</b> have been added:
