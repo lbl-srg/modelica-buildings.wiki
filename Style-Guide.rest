@@ -82,7 +82,7 @@ Equations and Algorithms
 #. Avoid events where possible.
 #. Only divide by quantities that cannot take on zero. For example, if
    ``x`` may take on zero, use ``y=x``, not ``1=y/x``, as the second
-   version indicates to a simulator that it is save to divide by ``x``.
+   version indicates to a simulator that it is safe to divide by ``x``.
 #. Use the ``assert`` function to check for invalid values of
    parameters or variables. For example, use
    ``assert(phi>=0, "Relative humidity must not be negative.")``
