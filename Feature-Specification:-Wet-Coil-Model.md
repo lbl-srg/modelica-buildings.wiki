@@ -157,7 +157,7 @@ The EnergyPlus algorithm uses slightly different variable values for determing t
   Real fraWet(min=0.0, max=1.0)
     "Fraction of the coil surface that is wet";
   Modelica.SIunits.Temperature T1in
-    "Dew point temperature of fluid 1 ('water') at inlet";
+    "Temperature of fluid 1 ('water') at inlet";
   Modelica.SIunits.Temperature T2inSur
     "Surface temperature of coil at fluid 2 ('air') inlet";
   Modelica.SIunits.Temperature T2inDewPoi
