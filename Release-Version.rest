@@ -78,7 +78,7 @@ To make a release of the Modelica library, proceed as follows:
    ``postBuildingsTagToSrg.sh``.
    (This step will start Dymola to export the html documentation, and also clean up the
    formatting of the documentation.)
-#. Update http://simulationresearch.lbl.gov/modelica/Download.
+#. Update http://simulationresearch.lbl.gov/modelica/download.html
 #. Update the web link using
    
    .. code-block:: bash
