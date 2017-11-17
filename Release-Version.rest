@@ -8,8 +8,9 @@ Modelica library
 
 To make a release of the Modelica library, proceed as follows:
 
-#. Merge all changes to the ``release`` branch.
-#. On the ``release`` branch, update the first lines in the file
+#. Address all milestones for this release, https://github.com/lbl-srg/modelica-buildings/milestones
+#. Merge all changes to the ``release`` or ``master`` branch.
+#. Update the first lines in the file
    ``Buildings/package.mo``, such as
 
    .. code-block:: modelica
@@ -63,18 +64,20 @@ To make a release of the Modelica library, proceed as follows:
 
    .. code-block:: bash
 
-      makeRelease.py --version 1.0.0
+      makeRelease.py --version 1.0.0 --base-branch master
 
    or
 
    .. code-block:: bash
 
-      makeRelease.py --version 1.0.0-rc.1
+      makeRelease.py --version 1.0.0-rc.1 --base-branch master
 
 
 
 #. Copy the files to the web server using the script
    ``postBuildingsTagToSrg.sh``.
+   (This step will start Dymola to export the html documentation, and also clean up the
+   formatting of the documentation.)
 #. Update http://simulationresearch.lbl.gov/modelica/Download.
 #. Update the web link using
    
