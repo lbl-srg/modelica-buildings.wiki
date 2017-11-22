@@ -79,13 +79,16 @@ To make a release of the Modelica library, proceed as follows:
    (This step will start Dymola to export the html documentation, and also clean up the
    formatting of the documentation.)
 #. Update http://simulationresearch.lbl.gov/modelica/download.html
+   
+   * Add to list of releases.
+   * Add blog post.
+
 #. Update the web link using
    
    .. code-block:: bash
 
       cd /usr/local/www/simulationresearch/modelica/releases
-      rm latest
-      ln -s vX.Y+build.Z latest
+      rm latest && ln -s vX.Y.Z latest
 
 #. Prepare next development version by:
 #. Adding a new ``ReleaseNotes`` package to ``Buildings/package.mo``.
