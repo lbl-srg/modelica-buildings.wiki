@@ -60,17 +60,17 @@ To make a release of the Modelica library, proceed as follows:
       make linkcheck
       make copytowww
 
-#. Run the script ``makeRelease.py`` with arguments such as
+#. Run the script ``make_release.py`` with arguments such as
 
    .. code-block:: bash
 
-      makeRelease.py --version 1.0.0 --base-branch master
+      make_release.py --version 1.0.0 --base-branch master
 
    or
 
    .. code-block:: bash
 
-      makeRelease.py --version 1.0.0-rc.1 --base-branch master
+      make_release.py --version 1.0.0-rc.1 --base-branch master
 
 
 
