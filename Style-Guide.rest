@@ -363,7 +363,5 @@ Unit Tests
    and run the unit tests.
    Unit tests should cover all branches of ``if-then`` constructs.
    See `unit test implementation <Unit-Tests>`__.
-2. Use ``Buildings.Utilities.Diagnostics.AssertEquality`` to cause a
-   test to fail if the result is incorrect.
-3. Ensure that no unit test requires a numerical Jacobian. If a
+2. Ensure that no unit test requires a numerical Jacobian. If a
    numerical Jacobian is needed, improve the model.
