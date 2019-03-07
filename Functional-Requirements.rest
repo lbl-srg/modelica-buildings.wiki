@@ -14,9 +14,8 @@ Physics to be modeled include:
 * Air with CO2 and humidity concentration, and water, based on the
   `Modelica.Media <http://www.modelica.org/events/modelica2006/Proceedings/sessions/Session6b1.pdf>`_
   library. 
-* Transport delay in fluid flow networks. In a first version,
-  this will be approximated by a first order delay; with a plug flow model
-  being added later as needed. 
+* Transport delay in fluid flow networks, both,
+  approximated by a first order delay or modeled using a plug flow model.
 * Adiabatic cooling using a cooling tower
   or an air humidifier. 
 * Cooling coil with water vapor condensation and
