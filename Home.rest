@@ -1,3 +1,8 @@
+This site provides information for developers. For a user guide, see
+https://simulationresearch.lbl.gov/modelica/userGuide
+and for further information about implementing your own models, see also
+https://simulationresearch.lbl.gov/modelica/userGuide/development.html.
+
 +---------------------------------------------------------------+--------------------------------------------------------------------------------------------+
 | Main page                                                     | About                                                                                      |
 +===============================================================+============================================================================================+
