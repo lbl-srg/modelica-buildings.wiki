@@ -9,6 +9,7 @@ Code changes should be done as follows:
       ``issue17_enthalpySensor``. 
    #. if the new feature is based on a staging branch like ``issue1437_staging``, make the 
       branch starting from it, call the new branch like ``issue1437_1614_ets_indirectCooling``.
+
    This step requires push right to push the new branch to the ``Buildings`` repository.
 
 #. If you don't have push right to the ``Building`` repository, fork ``Buildings`` repository 
