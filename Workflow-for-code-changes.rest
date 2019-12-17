@@ -2,9 +2,18 @@ This page describes the workflow for changing source code and documentation.
 Code changes should be done as follows:
 
 #. Open a new issue, and assign it to the one who can address it (which may be you).
-#. Make a new branch starting from the ``master`` branch. Call this branch something
-   like ``issue17_enthalpySensor``, that is, use the issue number and
-   a brief description of the revised feature.
+#. Make a new branch and call the branch with name including issue number and a brief
+   description of the revised feature, 
+
+   #. if make the branch starting from the ``master`` branch, call it like 
+      ``issue17_enthalpySensor``. 
+   #. if the new feature is based on a staging branch like ``issue1437_staging``, make the 
+      branch starting from it, call the new branch like ``issue1437_1614_ets_indirectCooling``.
+   This step requires push right to push the new branch to the ``Buildings`` repository.
+
+#. If you don't have push right to the ``Building`` repository, fork ``Buildings`` repository 
+   to your account. In your own fork, implement following two steps in the new branch specified
+   in last step, e.g. ``issue17_enthalpySensor`` (or ``issue1437_1614_ets_indirectCooling``).
 #. Document your changes on the issue tracker and implement them on the branch.
 #. If you correct a bug, it is good practice to implement a unit tests that reproduces the
    bug, and then show that your revisions correct the bug. This unit test then
@@ -15,14 +24,24 @@ Code changes should be done as follows:
    stored and compared when running unit tests.
 #. When done with the implementation,
 
-   #. merge the latest version from the ``master`` to your branch,
+   #. merge the latest version from the ``master`` or the staging branch like ``issue1437_staging`` 
+      to your branch,
    #. update the release notes in the top-level ``package.mo`` file, and
       update the conversion script as needed in ``Resources/Scripts/Dymola``.
    #. run the unit tests,
-   #. make a pull request from your branch to the ``master``,
+   #. make a pull request,
+
+      #. merge from your branch to the ``master``,
+      #. if the new feature was developed based on the staging branch (e.g. ``issue1437_staging``), 
+         then merge from your branch (e.g. ``issue1437_1614_ets_indirectCooling``) to the staging 
+         branch,
+      #. if you don't have push right to ``Buildings`` repository and the new feature was 
+         developed based on the staging branch, then merge from your branch on your repository 
+         to the same branch on ``Building`` repository.
+
    #. assign the issue to @mwetter for review and for merging it the master branch.
 
 #. When reviewing other's code, add your comments on the issue tracker.
-#. If the revisions are reviewed and correct, merge the pull requests to the master,
+#. If the revisions are reviewed and correct, merge the pull requests,
    delete the branch and close the ticket.
    If the revisions need further work, assign the issue to the original author.

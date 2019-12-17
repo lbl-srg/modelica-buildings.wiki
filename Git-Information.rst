@@ -72,6 +72,38 @@ account. Next, run
 Finally, on the web interface of your account, issue a *Pull Request* so
 that the changes are merged to the ``master`` branch.
 
+Make changes on the development branch of your own fork
+-------------------------------------------------------
+
+To fork the main repository to your own account, make changes on the 
+development branch, and issue a pull request, proceed as follows:
+
+First, on the web interface, press *Fork* to fork the repository to your
+account. Next, run
+
+.. code:: bash
+
+    git clone https://github.com/YOUR_LOGIN/modelica-buildings.git
+    # Make some changes
+    cd modelica-buildings/
+    # Add a remote upstream so that you can get changes from the master branch
+    git remote add upstream https://github.com/lbl-srg/modelica-buildings.git
+    # Fetch upstream changes, without changing local files
+    git fetch upstream
+    # Change to the development branch
+    git checkout issue1437_1614_ets_indirectCooling
+    # Implement the change
+    emacs README.md 
+    git commit -m "Made changes to README.md" README.md
+    # Merge the changes from the upstream issue1437_1614_ets_indirectCooling (the main repo) with your local files
+    git merge upstream/issue1437_1614_ets_indirectCooling
+    # Push the changes to your repository
+    git push
+
+Finally, on the web interface of your account, issue a *Pull Request* so
+that the changes are merged to the ``issue1437_1614_ets_indirectCooling``
+branch (the main repo).
+
 Make changes using a branch of the master branch
 ================================================
 
