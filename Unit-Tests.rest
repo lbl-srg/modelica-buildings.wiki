@@ -1,18 +1,21 @@
 Introduction
 ============
 
-For each model of the ``Buildings`` library, there is an example model
-that illustrates its use and that is used for running automatic unit
-test. It is recommended to run the unit tests frequently when modifying
+For each model of the ``Buildings`` library, there is at least one example model
+that illustrates its use. The example model is also used for running automatic unit
+tests. It is recommended to run the unit tests frequently when modifying
 the library to make sure no model breaks as changes are being made.
 
 Example models that can be used for unit tests are stored in the
-directory ``Buildings/[package name]/Examples``, where
+directory ``Buildings/[package name]/Examples``, or 
+``Buildings/[package name]/Validations`` where
 ``[package name]`` is the name of the package that contains the model
 that is to be tested. The scripts that run these examples are stored in
 the directory
-``Buildings/Resources/Scripts/[simulator name]/[package name]/Examples``.
-For now, the only simulator that is supported is Dymola, but we plan to
+``Buildings/Resources/Scripts/[simulator name]/[package name]/Examples`` or
+``Buildings/Resources/Scripts/[simulator name]/[package name]/Validations``.
+
+The supported simulators include Dymola and JModelica, and we plan to
 add support for other simulation environments when they support
 ``Modelica.Fluid`` and ``Modelica.Media`` (or the subset of these
 libraries that are used in the ``Buildings`` library).
@@ -22,7 +25,7 @@ The next sections describe how to run the unit tests.
 Software requirements
 ---------------------
 
-The scripts require Python 2.6 or 2.7. Python 3.x is not yet supported.
+The scripts require Python 3.6 or above; Python 2.6 or 2.7 is also supported.
 In addition to ``buildingspy``, the Python packages
 http://matplotlib.sourceforge.net/ and http://numpy.scipy.org/ are
 required.
