@@ -32,7 +32,6 @@ To make a release of the Modelica library, proceed as follows:
    The keyword ``dateModified`` is changed with each new patch.
    Use the date format above, which can be processed by
    Modelica tools.
-   The keyword ``versionBuild`` is no longer used.
 
 #. On the ``release`` branch, change ``README.md`` to update the line
 
@@ -49,8 +48,6 @@ To make a release of the Modelica library, proceed as follows:
 #. Make sure that the conversion script, such as
    ``ConvertBuildings_from_1.6_to_2.0.mos``, contains all update
    commands.
-#. Run the script ``bin/checkRelease.py`` to check for invalid syntax.
-#. Run the `unit tests <Unit-Tests>`_.
 #. Update the user guide by typing
     
    .. code-block:: bash
