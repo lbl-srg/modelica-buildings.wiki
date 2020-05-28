@@ -8,8 +8,7 @@ General
 -------
 
 1. Follow the conventions in
-   `Buildings.UsersGuide.Conventions <http://simulationresearch.lbl.gov/modelica/releases/latest/help/Buildings_UsersGuide.html#Buildings.UsersGuide.Conventions>`__. (This link
-   will be replaced with a link to the Annex library when the first html version is posted.)
+   `Buildings.UsersGuide.Conventions <http://simulationresearch.lbl.gov/modelica/releases/latest/help/Buildings_UsersGuide.html#Buildings.UsersGuide.Conventions>`__.
 2. Partial classes and base classes that are not of interest to the user
    should be stored in a subdirectory called ``BaseClasses``.
    Each other class, except for constants, must have an icon.
