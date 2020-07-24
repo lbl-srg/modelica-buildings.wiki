@@ -132,8 +132,8 @@ Furthermore each model must fulfill following requirements:
 4. The ``StopTime`` annotation must be present to add the model to the unit tests of OpenModelica.
 5. The  ``StartTime``, and ``StopTime`` of the ``experiment`` annotation are not allowed to use multiplication (e.g. ``StartTime=6*86400``), only literal values are allowed. This is required by JModelica and OpenModelica
 6. The ``Tolerance``, ``StartTime``, and ``StopTime`` defined in the Modelica model must match the ``tolerance``, ``startTime``, and ``stopTime`` defined in the corresponding Modelica script.
-7. A blank line is needed at the end of each `*.mos` script for Dymola testing.
-8. Remember that the protected instances are not accessible through `*.mos` scripts.
+7. A blank line is needed at the end of each ``*.mos`` script for Dymola testing.
+8. Remember that the protected instances are not accessible through ``*.mos`` scripts.
 9. The ``__Dymola_Commands`` annotation will add an item to Dymola's pull-down menu. The Modelica script needs to contain a plot command that plots model results. Only plotted results will be included in when comparing the new results with reference results. For example, the script to run the unit test for the model ``Damper`` is as follows:
 
 ::
