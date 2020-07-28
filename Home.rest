@@ -12,8 +12,6 @@ https://simulationresearch.lbl.gov/modelica/userGuide/development.html.
 +---------------------------------------------------------------+--------------------------------------------------------------------------------------------+
 | `Bug report <wiki/Bug-Report>`_                               | How to file a bug report                                                                   |
 +---------------------------------------------------------------+--------------------------------------------------------------------------------------------+
-| `Style guide <wiki/Style-Guide>`_                             | Style guide and coding conventions that need to be followed to contribute to the library   |
-+---------------------------------------------------------------+--------------------------------------------------------------------------------------------+
 | `Unit tests <wiki/Unit-Tests>`_                               | How to add models to the unit tests and how to run the unit tests                          |
 +---------------------------------------------------------------+--------------------------------------------------------------------------------------------+
 | `Release version <wiki/Release-Version>`_                     | How to release a new version                                                               |
