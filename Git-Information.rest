@@ -5,6 +5,9 @@ github introduction: https://try.github.io
 
 github cheat sheet: https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.md
 
+For Spawn of EnergyPlus, which is in development at https://github.com/lbl-srg/modelica-buildings/issues/1129
+the program https://git-lfs.github.com/ need to be installed.
+
 
 
 Structure of branches used in the Buildings library
