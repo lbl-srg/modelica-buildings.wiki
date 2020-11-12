@@ -39,6 +39,11 @@ branching model:
 |               | The ``Buildings`` directory is renamed to include the version number, such as   |
 |               | ``Buildings 1.5``.                                                              |
 +---------------+---------------------------------------------------------------------------------+
+| maint_7.0.x   | These branches are maintenance branches that only include backward compatible   |
+|               | changes.                                                                        |
+|               | They must be compatible with, for example, 7.0.0 without a conversion script.   |
+|               | They generally don't contain new classes.                                       |
++---------------+---------------------------------------------------------------------------------+
 
 
 Official versions are tagged and developed from the ``release`` branch.
