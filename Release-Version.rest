@@ -9,7 +9,7 @@ Modelica library
 To make a release of the Modelica library, proceed as follows:
 
 #. Address all milestones for this release, https://github.com/lbl-srg/modelica-buildings/milestones
-#. Merge all changes to the ``release`` or ``master`` branch.
+#. Merge all changes to the ``release``, ``maint_*` or ``master`` branch.
 #. Update the first lines in the file
    ``Buildings/package.mo``, such as
 
@@ -33,7 +33,7 @@ To make a release of the Modelica library, proceed as follows:
    Use the date format above, which can be processed by
    Modelica tools.
 
-#. On the ``release`` branch, change ``README.md`` to update the line
+#. On the branch that has the files to be released, change ``README.md`` to update the line
 
    .. code-block:: modelica
 
