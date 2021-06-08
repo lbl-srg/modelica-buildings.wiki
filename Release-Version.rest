@@ -69,7 +69,9 @@ To make a release of the Modelica library, proceed as follows:
 
       make_release.py --version 1.0.0-rc.1 --base-branch master
 
-
+#. Make sure the release notes and the release asset, such as ``Buildings-v8.0.0.zip`` are uploaded at
+   https://github.com/lbl-srg/modelica-buildings/releases.
+   This zip file contains all binaries.
 
 #. Copy the files to the web server using the script
    ``postBuildingsTagToSrg.sh``.
