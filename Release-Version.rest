@@ -119,12 +119,6 @@ To make a release of the Modelica library, proceed as follows:
       </li>
       </li>
 
-#. To change back to the ``master`` branch, type
-
-   .. code-block:: bash
-
-      git checkout master
-
 
 User Guide
 ----------
