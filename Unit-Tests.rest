@@ -94,6 +94,7 @@ The script ``runUnitTests.py`` calls a python script that
 
 If no errors occurred during the unit tests, then the script returns 0.
 Otherwise, it returns a non-zero exit value.
+
 For options, such as to select the simulator, run ``../bin/runUnitTests.py -h``.
 
 How to include models as part of the unit tests
