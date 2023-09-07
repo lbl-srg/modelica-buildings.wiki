@@ -10,6 +10,8 @@ To make a release of the Modelica library, proceed as follows:
 
 #. Address all milestones for this release, https://github.com/lbl-srg/modelica-buildings/milestones
 #. Merge all changes to the ``release``, ``maint_*`` or ``master`` branch.
+#. Make sure the regression tests for ``Buildings.Templates`` have been run (as they use a checksum of ``Buildings.Templates`` only
+   and are not automatically triggered if other models change.
 #. Update the first lines in the file
    ``Buildings/package.mo``, such as
 
