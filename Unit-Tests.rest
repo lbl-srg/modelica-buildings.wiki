@@ -27,7 +27,7 @@ Software requirements
 
 The scripts require Python 3.8 or above.
 To install ``buildingspy``, proceed as described in https://simulationresearch.lbl.gov/modelica/buildingspy/install.html
-To see what version has been used for a particular development branch, see the variable ``BUILDINGSPY_VERSION`` in ``modelica-ibpsa/.travis.yml``.
+To see what version has been used for a particular development branch, see the variable ``BUILDINGSPY_VERSION`` in ``modelica-buildings/.travis.yml``.
 
 Executing the unit tests
 ------------------------
