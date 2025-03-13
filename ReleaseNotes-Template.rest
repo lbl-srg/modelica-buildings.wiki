@@ -2,6 +2,7 @@ Use this template to make a new ReleaseNotes in ``Buildings/package.mo``
 
 .. code:: modelica
 
+   within Buildings.UsersGuide.ReleaseNotes;
    class Version_X_Y_Z "Version X.Y.Z"
      extends Modelica.Icons.ReleaseNotes;
        annotation (Documentation(info="<html>
