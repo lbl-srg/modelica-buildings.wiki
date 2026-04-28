@@ -50,13 +50,15 @@ Software Interface
 ------------------
 
 To be able to model a building's thermal response in EnergyPlus and to
-model supervisory controls in MATLAB/Simulink or in Ptolemy II,
-interfaces need to allow linking Modelica models to other simulators
-using 
+interface with other tools such as for data analysis, ML, or
+optimization
+interfaces need to allow linking Modelica models to other simulators.
+Such interfaces include
 
-* Functional Mockup Units,
+* Functional Mockup Unit interfaces,
+* an EnergyPlus co-simulation that is integrated in Modelica,
 * the `Building Controls Virtual Test Bed <http://simulationresearch.lbl.gov/bcvtb>`_, and
-* direct coupling through Python 2.7 embedded in Modelica.
+* direct coupling through Python embedded in Modelica.
 
 Post-Processing
 ---------------
