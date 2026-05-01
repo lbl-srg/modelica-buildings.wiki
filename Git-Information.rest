@@ -5,10 +5,6 @@ github introduction: https://try.github.io
 
 github cheat sheet: https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.md
 
-For Spawn of EnergyPlus, which is in development at https://github.com/lbl-srg/modelica-buildings/issues/1129
-the program https://git-lfs.github.com/ needs to be installed. 
-
-
 
 Structure of branches used in the Buildings library
 ===================================================
@@ -27,35 +23,21 @@ branching model:
 |               | is a descriptive name, such as ``solarCollector`` if this is a bug fix for a    |
 |               | solar collector.                                                                |
 +---------------+---------------------------------------------------------------------------------+
-| release       | Official releases are prepared on this branch. In this branch, the              |
-|               | ``Buildings`` directory does not contain the version number,                    |
-|               | as this would make it impossible to automatically merge pull requests           |
-|               | through the github web interface.                                               |
-|               | The ``Buildings`` directory contains the ``help`` directory with the html       |
-|               | help files.                                                                     |
-+---------------+---------------------------------------------------------------------------------+
-| 1.5+build.1   | These branches include official releases. They are built automatically          |
-|               | from the ``release`` branch and tagged as ``1.5+build.1``.                      |
-|               | The ``Buildings`` directory is renamed to include the version number, such as   |
-|               | ``Buildings 1.5``.                                                              |
-+---------------+---------------------------------------------------------------------------------+
 | maint_7.0.x   | These branches are maintenance branches that only include backward compatible   |
 |               | changes.                                                                        |
 |               | They must be compatible with, for example, 7.0.0 without a conversion script.   |
 |               | They generally don't contain new classes.                                       |
 +---------------+---------------------------------------------------------------------------------+
 
+Official versions are tagged and developed from the ``master`` and the ``maint_*`` branches.
 
-Official versions are tagged and developed from the ``release`` branch.
-
-Hence, all development forks of and, once it is tested and stable,
-merges into the ``master`` branch. The ``release`` branch only gets
-updated with code that is close to a release.
+Hence, all development forks off and, once it is tested and stable,
+merges into the ``master`` branch and/or the `maint_*` branches.
 
 Make changes on the master of your own fork
 -------------------------------------------
 
-To fork the main branch to your own repository, make changes there, and
+To fork the master branch to your own repository, make changes there, and
 issue a pull request, proceed as follows:
 
 First, on the web interface, press *Fork* to fork the repository to your
