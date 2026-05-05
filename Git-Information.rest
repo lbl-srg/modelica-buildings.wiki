@@ -1,4 +1,4 @@
-GIT information
+GIT information test
 ===============
 
 github introduction: https://try.github.io
