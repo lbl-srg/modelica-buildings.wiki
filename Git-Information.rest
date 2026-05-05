@@ -7,22 +7,44 @@ github cheat sheet: https://github.com/tiimgreen/github-cheat-sheet/blob/master/
 
 General Overview of Buildings Library Development 
 ===================================================
-The Buildings Library development is mostly on branches that forked off from the master branch, and has names such as ``issueXXX_doc``, where ``XXX`` is the issue number. The master branch becomes the next release with the highest semantic version.
 
-For example, suppose the current release is 12.1.0, and the ``master`` branch has backward incompatible changes. If there is a bug fix that is compatible with users' models that use 12.1.0, then we typically port it down to ``maint_12.x``, and eventually release it as 12.1.1. If there is a new component on the master that we think may be worthwhile for users of 12.1.0, then we add it to ``maint_12.x``, and then release it as 12.2.0. Here, the middle number increased as the release has new functionality. One should be able to switch from 12.0.0 to any other higher 12.*.* number. Results may differ -- if there was a bug fix or an improvement to a model -- but the names of public parameters, input, outputs, variables and class names remain the same.
+Development of the Buildings Library is primarily conducted on branches forked from the ``master``
+branch. These branches are typically named according to the issue they address, such as
+``issueXXX_doc`` (where ``XXX`` is the issue number). The ``master`` branch becomes
+the next major release, designated by the highest semantic version number.
 
-Note that Modelica does not support models that use multiple versions together. For example, a user's model may use Buildings 11.0.0 or 12.0.0, but not both at the same time. The `uses <https://specification.modelica.org/master/annotations.html#modelica:uses>`_ statement in the top-level ``package.mo`` file instruct Modelica tools which version to load. Users can store multiple versions of the library on their computer, such as in directories
-```
-/usr/local/modelica/Buildings 11.0.0
-                    Buildings 11.1.0
-                    Buildings 12.0.0
-```
+For example, suppose the current stable release is 12.1.0, and the ``master`` branch contains
+backward-incompatible changes. If a bug fix is developed that remains compatible with user
+models built on 12.1.0, we typically backport it to the ``maint_12.x`` maintenance branch.
+This is eventually published as a patch release, such as 12.1.1.
+
+Similarly, if a new component introduced on ``master`` is deemed highly beneficial for users
+on the 12.1.0 release, we backport it to ``maint_12.x`` and publish it as a minor
+release, such as 12.2.0. In this case, the middle semantic digit increments to reflect the
+addition of new functionality.
+
+Users can safely upgrade from a baseline release (e.g., 12.0.0) to any higher release within the
+same major version series (e.g., any 12.*.* release). While computational results may exhibit
+minor variations due to underlying bug fixes or algorithmic improvements, the API remains stable:
+all public parameters, inputs, outputs, variables, and class names remain identical.
+
+Note that Modelica does not support using multiple versions of a library simultaneously
+within a single model. For example, a user's model may use Buildings 11.0.0 or 12.0.0, but
+not both at once. The `uses <https://specification.modelica.org/master/annotations.html#modelica:uses>`_
+annotation in the top-level ``package.mo`` file instructs Modelica tools on which specific
+version to load. Users can, however, store multiple versions of the library locally on
+their computer, organized in directories such as:
+
+.. code-block:: text
+
+   /usr/local/modelica/Buildings 11.0.0
+                       Buildings 11.1.0
+                       Buildings 12.0.0
 
 Structure of branches used in the Buildings library
 ===================================================
 
-Below are information for a typical workflow. We use the following
-branching model:
+Below are information for a typical workflow. We use the following branching model:
 
 +---------------+---------------------------------------------------------------------------------+
 | Branch        | Description                                                                     |
