@@ -63,13 +63,13 @@ To make a release of the Modelica library, proceed as follows:
 
    .. code-block:: bash
 
-      make_release.py --version 1.0.0 --base-branch master
+      ./make_release.py --repo modelica-buildings --version 1.0.0 --base-branch master
 
    or
 
    .. code-block:: bash
 
-      make_release.py --version 1.0.0-rc.1 --base-branch master
+      ./make_release.py --repo modelica-buildings --version 1.0.0-rc.1 --base-branch master
 
 #. On https://github.com/lbl-srg/modelica-buildings/releases,
    
